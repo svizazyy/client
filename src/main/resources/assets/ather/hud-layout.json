@@ -1,0 +1,208 @@
+{
+  "guiOpacity": 96,
+  "guiScale": 1,
+  "animationsEnabled": true,
+  "themeId": "galaxy-violet",
+  "elements": {
+    "hud-watermark": {
+      "id": "hud-watermark",
+      "label": "Znak wodny",
+      "x": 2,
+      "y": 3,
+      "scale": 1,
+      "opacity": 0.95,
+      "color": "#8b5cf6",
+      "visible": true
+    },
+    "hud-arraylist": {
+      "id": "hud-arraylist",
+      "label": "Lista tablicowa",
+      "x": 80,
+      "y": 3,
+      "scale": 1,
+      "opacity": 0.9,
+      "color": "#38bdf8",
+      "visible": true
+    },
+    "hud-keystrokes": {
+      "id": "hud-keystrokes",
+      "label": "Naciśnięcie klawiszy",
+      "x": 2,
+      "y": 16,
+      "scale": 1,
+      "opacity": 0.9,
+      "color": "#8b5cf6",
+      "visible": true
+    },
+    "hud-cps": {
+      "id": "hud-cps",
+      "label": "CPS HUD",
+      "x": 2,
+      "y": 48,
+      "scale": 1,
+      "opacity": 0.92,
+      "color": "#a855f7",
+      "visible": true
+    },
+    "hud-fps": {
+      "id": "hud-fps",
+      "label": "HUD FPS",
+      "x": 14,
+      "y": 48,
+      "scale": 1,
+      "opacity": 0.92,
+      "color": "#38bdf8",
+      "visible": true
+    },
+    "hud-ping": {
+      "id": "hud-ping",
+      "label": "Ping HUD",
+      "x": 25,
+      "y": 48,
+      "scale": 1,
+      "opacity": 0.9,
+      "color": "#22d3ee",
+      "visible": true
+    },
+    "hud-coords": {
+      "id": "hud-coords",
+      "label": "HUD współrzędnych",
+      "x": 2,
+      "y": 84,
+      "scale": 1,
+      "opacity": 0.9,
+      "color": "#cbd5e1",
+      "visible": true
+    },
+    "hud-potions": {
+      "id": "hud-potions",
+      "label": "Interfejs mikstury",
+      "x": 78,
+      "y": 58,
+      "scale": 1,
+      "opacity": 0.9,
+      "color": "#c084fc",
+      "visible": false
+    },
+    "hud-armor": {
+      "id": "hud-armor",
+      "label": "Interfejs pancerza",
+      "x": 64,
+      "y": 82,
+      "scale": 1,
+      "opacity": 0.92,
+      "color": "#38bdf8",
+      "visible": true
+    },
+    "hud-inventory": {
+      "id": "hud-inventory",
+      "label": "HUD ekwipunku",
+      "x": 35,
+      "y": 74,
+      "scale": 0.95,
+      "opacity": 0.9,
+      "color": "#8b5cf6",
+      "visible": false
+    },
+    "hud-target": {
+      "id": "hud-target",
+      "label": "Docelowy HUD",
+      "x": 64,
+      "y": 52,
+      "scale": 1,
+      "opacity": 0.96,
+      "color": "#8b5cf6",
+      "visible": true
+    },
+    "hud-direction": {
+      "id": "hud-direction",
+      "label": "HUD kierunku",
+      "x": 42,
+      "y": 3,
+      "scale": 1,
+      "opacity": 0.9,
+      "color": "#38bdf8",
+      "visible": false
+    },
+    "hud-clock": {
+      "id": "hud-clock",
+      "label": "HUD zegara",
+      "x": 86,
+      "y": 84,
+      "scale": 0.95,
+      "opacity": 0.85,
+      "color": "#cbd5e1",
+      "visible": false
+    },
+    "hud-session": {
+      "id": "hud-session",
+      "label": "HUD sesja",
+      "x": 80,
+      "y": 38,
+      "scale": 0.95,
+      "opacity": 0.88,
+      "color": "#a855f7",
+      "visible": false
+    },
+    "hud-speed": {
+      "id": "hud-speed",
+      "label": "Prędkość HUD",
+      "x": 2,
+      "y": 72,
+      "scale": 1,
+      "opacity": 0.9,
+      "color": "#22d3ee",
+      "visible": false
+    },
+    "hud-combo": {
+      "id": "hud-combo",
+      "label": "Kombinowany HUD",
+      "x": 2,
+      "y": 60,
+      "scale": 1,
+      "opacity": 0.92,
+      "color": "#d946ef",
+      "visible": true
+    },
+    "hud-radar": {
+      "id": "hud-radar",
+      "label": "HUD",
+      "x": 82,
+      "y": 20,
+      "scale": 1,
+      "opacity": 0.85,
+      "color": "#8b5cf6",
+      "visible": false
+    },
+    "hud-server": {
+      "id": "hud-server",
+      "label": "HUD serwera",
+      "x": 2,
+      "y": 92,
+      "scale": 0.9,
+      "opacity": 0.85,
+      "color": "#94a3b8",
+      "visible": false
+    },
+    "hud-stats": {
+      "id": "hud-stats",
+      "label": "HUD statystyka",
+      "x": 76,
+      "y": 72,
+      "scale": 0.95,
+      "opacity": 0.88,
+      "color": "#38bdf8",
+      "visible": false
+    },
+    "hud-custom-text": {
+      "id": "hud-custom-text",
+      "label": "Niestandardowy tekst HUD",
+      "x": 42,
+      "y": 12,
+      "scale": 0.95,
+      "opacity": 0.85,
+      "color": "#c084fc",
+      "visible": false
+    }
+  }
+}

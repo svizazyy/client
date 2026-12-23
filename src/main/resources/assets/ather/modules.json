@@ -1,0 +1,3528 @@
+{
+  "client": "ATHER CLIENT",
+  "minecraft": "1.21.4",
+  "total": 226,
+  "activeProfile": "pvp-box",
+  "modules": [
+    {
+      "id": "cmb-kill-aura",
+      "name": "Zabij Aurę",
+      "description": "Konfigurowalny profil automatycznego namierzania celów z regulacją zasięgu i rotacji.",
+      "category": "combat",
+      "subcategory": "Aura i Atak",
+      "tier": "hook",
+      "enabled": true,
+      "keybind": "R",
+      "favorite": true,
+      "settings": {
+        "range": 3.1,
+        "mode": "Najbliższy",
+        "swingCheck": true
+      }
+    },
+    {
+      "id": "cmb-triggerbot",
+      "name": "Botujący",
+      "description": "Reakcja ataku po najechaniu celownikiem na aktywny cel z losowym opóźnieniem.",
+      "category": "combat",
+      "subcategory": "Aura i Atak",
+      "tier": "hook",
+      "enabled": true,
+      "keybind": "V",
+      "favorite": false,
+      "settings": {
+        "delay": 45,
+        "onlyWeapon": true
+      }
+    },
+    {
+      "id": "cmb-autoclicker",
+      "name": "Automatyczne klikanie",
+      "description": "Generator stałego CPS z bezpiecznym rozkładem interwałów kliknięć.",
+      "category": "combat",
+      "subcategory": "Aura i Atak",
+      "tier": "hook",
+      "enabled": true,
+      "keybind": "C",
+      "favorite": false,
+      "settings": {
+        "cps": 11,
+        "jitter": true
+      }
+    },
+    {
+      "id": "cmb-crystal-aura",
+      "name": "Kryształowa Aura",
+      "description": "Preset wspierający walkę kryształami Endu i ocenę bezpiecznego dystansu.",
+      "category": "combat",
+      "subcategory": "Aura i Atak",
+      "tier": "hook",
+      "enabled": true,
+      "keybind": "X",
+      "favorite": false,
+      "settings": {
+        "placeRange": 4.2,
+        "safeHp": 8
+      }
+    },
+    {
+      "id": "cmb-reach",
+      "name": "Zasięg",
+      "description": "Wskaźnik i profil maksymalnego zasięgu trafienia dla broni 1.21.4.",
+      "category": "combat",
+      "subcategory": "Aura i Atak",
+      "tier": "analytics",
+      "enabled": true,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "displayRange": true,
+        "maxDist": 3
+      }
+    },
+    {
+      "id": "cmb-hitbox",
+      "name": "Hitbox",
+      "description": "Kontrola wizualizacji obrysów trafienia przeciwników w świecie gry.",
+      "category": "combat",
+      "subcategory": "Aura i Atak",
+      "tier": "render",
+      "enabled": true,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "color": "#a855f7",
+        "opacity": 65
+      }
+    },
+    {
+      "id": "cmb-criticals",
+      "name": "Krytyka",
+      "description": "Wsparcie wyczucia ciosów krytycznych na podstawie fazy skoku.",
+      "category": "combat",
+      "subcategory": "Aura i Atak",
+      "tier": "analytics",
+      "enabled": true,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "mode": "Wskaźnik",
+        "highlight": true
+      }
+    },
+    {
+      "id": "cmb-target-selector",
+      "name": "Selektor celu",
+      "description": "Reguły wyboru głównego celu do modułów bojowych i Target HUD.",
+      "category": "combat",
+      "subcategory": "Aura i Atak",
+      "tier": "hook",
+      "enabled": true,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "ignoreFriends": true,
+        "playersOnly": true
+      }
+    },
+    {
+      "id": "cmb-target-priority",
+      "name": "Priorytet celu",
+      "description": "Wagi sortowania przeciwników według zdrowia, zbroi i odległości.",
+      "category": "combat",
+      "subcategory": "Aura i Atak",
+      "tier": "analytics",
+      "enabled": true,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "order": "Dystans",
+        "lockTarget": false
+      }
+    },
+    {
+      "id": "cmb-attack-cooldown",
+      "name": "Czas odnowienia ataku",
+      "description": "Precyzyjny pasek gotowości kolejnego uderzenia przy celowniku.",
+      "category": "combat",
+      "subcategory": "Aura i Atak",
+      "tier": "hud",
+      "enabled": true,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "style": "Łuk",
+        "color": "#38bdf8"
+      }
+    },
+    {
+      "id": "cmb-auto-totem",
+      "name": "Auto Totem",
+      "description": "Automatyczne przenoszenie Totemu Nieśmiertelności do drugiej ręki przy niskim HP.",
+      "category": "combat",
+      "subcategory": "Ochrona i Bloki",
+      "tier": "hook",
+      "enabled": true,
+      "keybind": "G",
+      "favorite": true,
+      "settings": {
+        "threshold": 12,
+        "delay": 35
+      }
+    },
+    {
+      "id": "cmb-auto-trap",
+      "name": "Auto Trap",
+      "description": "Szybki układ bloków obsydianu do kontroli pozycji w walkach PvP.",
+      "category": "combat",
+      "subcategory": "Ochrona i Bloki",
+      "tier": "hook",
+      "enabled": true,
+      "keybind": "Z",
+      "favorite": false,
+      "settings": {
+        "blocksPerTick": 2,
+        "rotate": true
+      }
+    },
+    {
+      "id": "cmb-auto-web",
+      "name": "Auto Web",
+      "description": "Asysta szybkiego stawiania pajęczyny pod nogami nacierającego celu.",
+      "category": "combat",
+      "subcategory": "Ochrona i Bloki",
+      "tier": "hook",
+      "enabled": true,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "range": 3.5,
+        "autoSwitch": true
+      }
+    },
+    {
+      "id": "cmb-surround",
+      "name": "Otocz",
+      "description": "Ochronna konfiguracja bloków wokół gracza przeciwko eksplozjom.",
+      "category": "combat",
+      "subcategory": "Ochrona i Bloki",
+      "tier": "hook",
+      "enabled": true,
+      "keybind": "B",
+      "favorite": false,
+      "settings": {
+        "center": true,
+        "strict": true
+      }
+    },
+    {
+      "id": "cmb-auto-block",
+      "name": "Automatyczne blokowanie",
+      "description": "Synchronizacja tarczy między kolejnymi uderzeniami przeciwnika.",
+      "category": "combat",
+      "subcategory": "Ochrona i Bloki",
+      "tier": "hook",
+      "enabled": true,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "holdMs": 180,
+        "onlyAxeCheck": true
+      }
+    },
+    {
+      "id": "cmb-anti-knockback",
+      "name": "Ochrona przed odrzuceniem",
+      "description": "Parametry redukcji i pomiaru odrzutu w starciach na krawędziach.",
+      "category": "combat",
+      "subcategory": "Ochrona i Bloki",
+      "tier": "analytics",
+      "enabled": true,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "mode": "Pomiar",
+        "notify": true
+      }
+    },
+    {
+      "id": "cmb-scaffold",
+      "name": "Rusztowanie",
+      "description": "Asystent bezpiecznego budowania mostów pod stopami gracza.",
+      "category": "combat",
+      "subcategory": "Ochrona i Bloki",
+      "tier": "hook",
+      "enabled": true,
+      "keybind": "N",
+      "favorite": false,
+      "settings": {
+        "safeEdge": true,
+        "delay": 40
+      }
+    },
+    {
+      "id": "cmb-hole-filler",
+      "name": "Wypełniacz luk",
+      "description": "Szybkie domykanie pobliskich wyrw w podłożu podczas walk kryształowych.",
+      "category": "combat",
+      "subcategory": "Ochrona i Bloki",
+      "tier": "hook",
+      "enabled": true,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "radius": 3.5,
+        "onlyObsidian": true
+      }
+    },
+    {
+      "id": "cmb-auto-save",
+      "name": "Ratowanie",
+      "description": "Alert krytycznego zdrowia, braku totemu i pękającej zbroi w trakcie walki.",
+      "category": "combat",
+      "subcategory": "Ochrona i Bloki",
+      "tier": "analytics",
+      "enabled": true,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "hpAlert": 6,
+        "sound": true
+      }
+    },
+    {
+      "id": "cmb-sprint-reset",
+      "name": "Przeszedłem (W-Tap)",
+      "description": "Wskaźnik rytmu resetowania sprintu do utrzymywania dłuższych combo.",
+      "category": "combat",
+      "subcategory": "Ochrona i Bloki",
+      "tier": "analytics",
+      "enabled": true,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "window": 90,
+        "hudBar": true
+      }
+    },
+    {
+      "id": "cmb-interface",
+      "name": "Interfejs walk",
+      "description": "Główny panel telemetrii bojowej łączący CPS, combo i status celu.",
+      "category": "combat",
+      "subcategory": "Analityka i Info",
+      "tier": "hud",
+      "enabled": true,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "color": "#8b5cf6",
+        "opacity": 92
+      }
+    },
+    {
+      "id": "cmb-cps-counter",
+      "name": "Licznik CPS",
+      "description": "Pomiar kliknięć lewego i prawego przycisku myszy w czasie rzeczywistym.",
+      "category": "combat",
+      "subcategory": "Analityka i Info",
+      "tier": "hud",
+      "enabled": true,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "showRmb": true,
+        "opacity": 92
+      }
+    },
+    {
+      "id": "cmb-combo-counter",
+      "name": "Licznik Combo",
+      "description": "Liczy nieprzerwane serie trafień i resetuje się po otrzymaniu ciosu.",
+      "category": "combat",
+      "subcategory": "Analityka i Info",
+      "tier": "hud",
+      "enabled": true,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "timeout": 3,
+        "color": "#d946ef"
+      }
+    },
+    {
+      "id": "cmb-hit-indicators",
+      "name": "Wskaźniki trafień",
+      "description": "Kierunkowe oznaczenia trafień zadanych oraz otrzymanych.",
+      "category": "combat",
+      "subcategory": "Analityka i Info",
+      "tier": "hud",
+      "enabled": true,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "duration": 450,
+        "color": "#f43f5e"
+      }
+    },
+    {
+      "id": "cmb-indicators",
+      "name": "Wskaźniki bojowe",
+      "description": "Kompaktowe znaczniki stanu tarczy, totemu, krytyka i gotowości ciosu.",
+      "category": "combat",
+      "subcategory": "Analityka i Info",
+      "tier": "hud",
+      "enabled": true,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "compact": false,
+        "opacity": 90
+      }
+    },
+    {
+      "id": "cmb-attack-stats",
+      "name": "Statystyki ataków",
+      "description": "Bilans trafień, średnich obrażeń, procentu krytyków i maksymalnego combo.",
+      "category": "combat",
+      "subcategory": "Analityka i Info",
+      "tier": "analytics",
+      "enabled": true,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "resetOnRespawn": true,
+        "opacity": 88
+      }
+    },
+    {
+      "id": "cmb-notifications",
+      "name": "Powiadomienia bojowe",
+      "description": "Subtelne alerty o pęknięciu totemu przeciwnika i zmianie wyposażenia.",
+      "category": "combat",
+      "subcategory": "Analityka i Info",
+      "tier": "hud",
+      "enabled": true,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "position": "Dół prawo",
+        "duration": 2.5
+      }
+    },
+    {
+      "id": "cmb-analytics",
+      "name": "Analityka walk",
+      "description": "Zbiorcze podsumowanie rundy PvP: dokładność, wymiany i średni CPS.",
+      "category": "combat",
+      "subcategory": "Analityka i Info",
+      "tier": "analytics",
+      "enabled": true,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "trackHistory": true,
+        "opacity": 90
+      }
+    },
+    {
+      "id": "cmb-target-info",
+      "name": "Informacje docelowe",
+      "description": "Rozszerzone dane przeciwnika: HP, ping szacowany, dystans i stan bloków.",
+      "category": "combat",
+      "subcategory": "Analityka i Info",
+      "tier": "hud",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "showDistance": true,
+        "showAbsorb": true
+      }
+    },
+    {
+      "id": "cmb-armor-info",
+      "name": "Informacje o zbroi",
+      "description": "Podgląd procentowej trwałości hełmu, napierśnika, spodni i butów celu.",
+      "category": "combat",
+      "subcategory": "Analityka i Info",
+      "tier": "hud",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "warnThreshold": 25,
+        "showEnchants": true
+      }
+    },
+    {
+      "id": "cmb-target-hud",
+      "name": "Docelowy HUD",
+      "description": "Elegancka karta aktualnego przeciwnika z paskiem HP i ikoną wyposażenia.",
+      "category": "combat",
+      "subcategory": "Wizualizacje Walki",
+      "tier": "hud",
+      "enabled": false,
+      "keybind": null,
+      "favorite": true,
+      "settings": {
+        "style": "Kosmiczny",
+        "color": "#8b5cf6",
+        "opacity": 95
+      }
+    },
+    {
+      "id": "cmb-target-esp",
+      "name": "Docelowy ESP",
+      "description": "Animowana aureola wokół namierzonego przeciwnika ułatwiająca śledzenie.",
+      "category": "combat",
+      "subcategory": "Wizualizacje Walki",
+      "tier": "render",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "style": "Pierścień",
+        "color": "#38bdf8",
+        "opacity": 80
+      }
+    },
+    {
+      "id": "cmb-weapon-info",
+      "name": "Informacje o broni",
+      "description": "Wyświetla obrażenia, szybkość ataku i zaklęcia aktualnego narzędzia.",
+      "category": "combat",
+      "subcategory": "Wizualizacje Walki",
+      "tier": "hud",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "showDurability": true,
+        "opacity": 90
+      }
+    },
+    {
+      "id": "cmb-crosshair",
+      "name": "Celownik bojowy",
+      "description": "Dynamiczny celownik reagujący na ruch, trafienie oraz gotowość broni.",
+      "category": "combat",
+      "subcategory": "Wizualizacje Walki",
+      "tier": "render",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "size": 6,
+        "hitFlash": true,
+        "color": "#22d3ee"
+      }
+    },
+    {
+      "id": "cmb-profile",
+      "name": "Profil bojowy",
+      "description": "Szybki zestaw presetów parametrów walki dla miecza, siekiery i kryształów.",
+      "category": "combat",
+      "subcategory": "Wizualizacje Walki",
+      "tier": "analytics",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "preset": "BoxPvP"
+      }
+    },
+    {
+      "id": "cmb-replay",
+      "name": "Powtórka starcia",
+      "description": "Lekki rejestrator zdarzeń bojowych do analizy po zakończeniu pojedynku.",
+      "category": "combat",
+      "subcategory": "Wizualizacje Walki",
+      "tier": "analytics",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "maxSeconds": 30
+      }
+    },
+    {
+      "id": "cmb-settings-pack",
+      "name": "Ustawienia walki",
+      "description": "Centralny przełącznik profilowania animacji i redukcji szumu w trakcie PvP.",
+      "category": "combat",
+      "subcategory": "Wizualizacje Walki",
+      "tier": "analytics",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "lowVisuals": true
+      }
+    },
+    {
+      "id": "cmb-visualizer",
+      "name": "Wizualizator starcia",
+      "description": "Subtelny wykres rytmu uderzeń i wymian obrażeń w ostatniej minucie.",
+      "category": "combat",
+      "subcategory": "Wizualizacje Walki",
+      "tier": "hud",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "color": "#c084fc",
+        "opacity": 85
+      }
+    },
+    {
+      "id": "cmb-timeline",
+      "name": "Oś czasu i śledzenie",
+      "description": "Chronologiczny zapis ciosów, totemów, pereł oraz zmian dystansu.",
+      "category": "combat",
+      "subcategory": "Wizualizacje Walki",
+      "tier": "analytics",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "maxEntries": 20
+      }
+    },
+    {
+      "id": "mov-sprint",
+      "name": "Sprint",
+      "description": "Automatyczne utrzymywanie sprintu podczas ruchu do przodu.",
+      "category": "movement",
+      "subcategory": "Podstawowe",
+      "tier": "hook",
+      "enabled": true,
+      "keybind": "I",
+      "favorite": false,
+      "settings": {
+        "intensity": 70,
+        "opacity": 90,
+        "color": "#38bdf8"
+      }
+    },
+    {
+      "id": "mov-toggle-sprint",
+      "name": "Przełącz Sprint",
+      "description": "Przełącznik sprintu jednym kliknięciem z komunikatem stanu w HUD.",
+      "category": "movement",
+      "subcategory": "Podstawowe",
+      "tier": "hook",
+      "enabled": true,
+      "keybind": "K",
+      "favorite": false,
+      "settings": {
+        "intensity": 70,
+        "opacity": 90,
+        "color": "#38bdf8"
+      }
+    },
+    {
+      "id": "mov-sneak",
+      "name": "Skradanie",
+      "description": "Opcjonalne utrzymywanie trybu skradania przy budowaniu lub obronie.",
+      "category": "movement",
+      "subcategory": "Podstawowe",
+      "tier": "hook",
+      "enabled": true,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "intensity": 70,
+        "opacity": 90,
+        "color": "#38bdf8"
+      }
+    },
+    {
+      "id": "mov-toggle-sneak",
+      "name": "Przełączony tryb skradania",
+      "description": "Stałe przełączanie skradania bez trzymania klawisza Shift.",
+      "category": "movement",
+      "subcategory": "Podstawowe",
+      "tier": "hook",
+      "enabled": true,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "intensity": 70,
+        "opacity": 90,
+        "color": "#38bdf8"
+      }
+    },
+    {
+      "id": "mov-speed-mod",
+      "name": "Szybkość",
+      "description": "Profil dynamiki i pomiar chwilowej prędkości poziomej (b/s).",
+      "category": "movement",
+      "subcategory": "Podstawowe",
+      "tier": "analytics",
+      "enabled": true,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "intensity": 70,
+        "opacity": 90,
+        "color": "#38bdf8"
+      }
+    },
+    {
+      "id": "mov-step-assist",
+      "name": "Przejdź do",
+      "description": "Płynne pokonywanie niskich progów i śledzenie wysokości kroku.",
+      "category": "movement",
+      "subcategory": "Podstawowe",
+      "tier": "hook",
+      "enabled": true,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "intensity": 70,
+        "opacity": 90,
+        "color": "#38bdf8"
+      }
+    },
+    {
+      "id": "mov-fall-distance",
+      "name": "Odległość spadania",
+      "description": "Licznik wysokości upadku i ostrzeżenie przed obrażeniami.",
+      "category": "movement",
+      "subcategory": "Podstawowe",
+      "tier": "hud",
+      "enabled": true,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "intensity": 70,
+        "opacity": 90,
+        "color": "#38bdf8"
+      }
+    },
+    {
+      "id": "mov-plan-hud",
+      "name": "HUD planu",
+      "description": "Krótki podgląd zaplanowanego manewru oraz rytmu poruszania.",
+      "category": "movement",
+      "subcategory": "Telemetria",
+      "tier": "hud",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "intensity": 70,
+        "opacity": 90,
+        "color": "#38bdf8"
+      }
+    },
+    {
+      "id": "mov-coords-hud",
+      "name": "HUD współrzędnych",
+      "description": "Współrzędne X/Y/Z wraz z przelicznikiem Nether ↔ Overworld.",
+      "category": "movement",
+      "subcategory": "Telemetria",
+      "tier": "hud",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "intensity": 70,
+        "opacity": 90,
+        "color": "#38bdf8"
+      }
+    },
+    {
+      "id": "mov-direction-hud",
+      "name": "HUD kierunku",
+      "description": "Kompas N/E/S/W wraz z precyzyjnym kątem yaw.",
+      "category": "movement",
+      "subcategory": "Telemetria",
+      "tier": "hud",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "intensity": 70,
+        "opacity": 90,
+        "color": "#38bdf8"
+      }
+    },
+    {
+      "id": "mov-stats",
+      "name": "Statystyki ruchu",
+      "description": "Średnia prędkość, czas w biegu oraz pokonany dystans sesji.",
+      "category": "movement",
+      "subcategory": "Telemetria",
+      "tier": "analytics",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "intensity": 70,
+        "opacity": 90,
+        "color": "#38bdf8"
+      }
+    },
+    {
+      "id": "mov-speed-display",
+      "name": "Wyświetl prędkość",
+      "description": "Kompaktowa wartość b/s umieszczona obok celownika lub w rogu ekranu.",
+      "category": "movement",
+      "subcategory": "Telemetria",
+      "tier": "hud",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "intensity": 70,
+        "opacity": 90,
+        "color": "#38bdf8"
+      }
+    },
+    {
+      "id": "mov-graph",
+      "name": "Wykres ruchu",
+      "description": "Liniowy podgląd stabilności strafe i przyspieszeń.",
+      "category": "movement",
+      "subcategory": "Telemetria",
+      "tier": "hud",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "intensity": 70,
+        "opacity": 90,
+        "color": "#38bdf8"
+      }
+    },
+    {
+      "id": "mov-speed-graph",
+      "name": "Wykres prędkości",
+      "description": "Historia prędkości gracza w ostatnich 10 sekundach.",
+      "category": "movement",
+      "subcategory": "Telemetria",
+      "tier": "hud",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "intensity": 70,
+        "opacity": 90,
+        "color": "#38bdf8"
+      }
+    },
+    {
+      "id": "mov-jump-stats",
+      "name": "Statystyki skoków",
+      "description": "Licznik skoków, średnia odległość i precyzja lądowań.",
+      "category": "movement",
+      "subcategory": "Telemetria",
+      "tier": "analytics",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "intensity": 70,
+        "opacity": 90,
+        "color": "#38bdf8"
+      }
+    },
+    {
+      "id": "mov-landing-fx",
+      "name": "Efekty lądowania",
+      "description": "Subtelny kosmiczny pierścień na ziemi przy twardym lądowaniu.",
+      "category": "movement",
+      "subcategory": "Telemetria",
+      "tier": "render",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "intensity": 70,
+        "opacity": 90,
+        "color": "#38bdf8"
+      }
+    },
+    {
+      "id": "mov-step-counter",
+      "name": "Licznik kroków",
+      "description": "Zlicza kroki wykonane podczas bieżącej sesji gry.",
+      "category": "movement",
+      "subcategory": "Telemetria",
+      "tier": "analytics",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "intensity": 70,
+        "opacity": 90,
+        "color": "#38bdf8"
+      }
+    },
+    {
+      "id": "mov-replay",
+      "name": "Powtórka trasy",
+      "description": "Zapisuje uproszczoną ścieżkę ruchu do analizy parkour.",
+      "category": "movement",
+      "subcategory": "Trening",
+      "tier": "analytics",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "intensity": 70,
+        "opacity": 90,
+        "color": "#38bdf8"
+      }
+    },
+    {
+      "id": "mov-parkour-coach",
+      "name": "Trener Parkour",
+      "description": "Mierzy odstępy czasowe skoków i pomaga poprawić wyczucie krawędzi.",
+      "category": "movement",
+      "subcategory": "Trening",
+      "tier": "analytics",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "intensity": 70,
+        "opacity": 90,
+        "color": "#38bdf8"
+      }
+    },
+    {
+      "id": "mov-jump-coach",
+      "name": "Trenerzy skoków",
+      "description": "Wskazuje optymalny moment wybicia z bloku.",
+      "category": "movement",
+      "subcategory": "Trening",
+      "tier": "analytics",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "intensity": 70,
+        "opacity": 90,
+        "color": "#38bdf8"
+      }
+    },
+    {
+      "id": "mov-sprint-coach",
+      "name": "Trener Sprintu",
+      "description": "Monitoruje ciągłość sprintu oraz straty prędkości w zakrętach.",
+      "category": "movement",
+      "subcategory": "Trening",
+      "tier": "analytics",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "intensity": 70,
+        "opacity": 90,
+        "color": "#38bdf8"
+      }
+    },
+    {
+      "id": "mov-practice",
+      "name": "Praktyka ruchu",
+      "description": "Licznik powtórzeń dla ćwiczeń strafe i skoków przez bloki.",
+      "category": "movement",
+      "subcategory": "Trening",
+      "tier": "analytics",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "intensity": 70,
+        "opacity": 90,
+        "color": "#38bdf8"
+      }
+    },
+    {
+      "id": "mov-trajectory",
+      "name": "Podgląd trajektorii",
+      "description": "Wyświetla przewidywany łuk lotu perły, łuku lub trójzębu.",
+      "category": "movement",
+      "subcategory": "Trening",
+      "tier": "render",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "intensity": 70,
+        "opacity": 90,
+        "color": "#38bdf8"
+      }
+    },
+    {
+      "id": "mov-elytra-hud",
+      "name": "HUD Elytry",
+      "description": "Wysokość, prędkość w locie, kąt pitch i trwałość skrzydeł.",
+      "category": "movement",
+      "subcategory": "Pojazdy i Środowisko",
+      "tier": "hud",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "intensity": 70,
+        "opacity": 90,
+        "color": "#38bdf8"
+      }
+    },
+    {
+      "id": "mov-boat-hud",
+      "name": "HUD łodzi",
+      "description": "Prędkość na lodzie/wodzie i kierunek podczas jazdy łodzią.",
+      "category": "movement",
+      "subcategory": "Pojazdy i Środowisko",
+      "tier": "hud",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "intensity": 70,
+        "opacity": 90,
+        "color": "#38bdf8"
+      }
+    },
+    {
+      "id": "mov-horse-hud",
+      "name": "HUD konia",
+      "description": "Statystyki prędkości i wysokości skoku dosiadanego wierzchowca.",
+      "category": "movement",
+      "subcategory": "Pojazdy i Środowisko",
+      "tier": "hud",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "intensity": 70,
+        "opacity": 90,
+        "color": "#38bdf8"
+      }
+    },
+    {
+      "id": "mov-swim-hud",
+      "name": "HUD pływania",
+      "description": "Poziom tlenu, prędkość pod wodą i wskaźnik głębokości.",
+      "category": "movement",
+      "subcategory": "Pojazdy i Środowisko",
+      "tier": "hud",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "intensity": 70,
+        "opacity": 90,
+        "color": "#38bdf8"
+      }
+    },
+    {
+      "id": "mov-climb-hud",
+      "name": "HUD wspinaczkowy",
+      "description": "Szybkość wspinania po drabinach, pnączach i rusztowaniach.",
+      "category": "movement",
+      "subcategory": "Pojazdy i Środowisko",
+      "tier": "hud",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "intensity": 70,
+        "opacity": 90,
+        "color": "#38bdf8"
+      }
+    },
+    {
+      "id": "mov-notifications",
+      "name": "Powiadomienia o ruchu",
+      "description": "Subtelne informacje o zmianie stanu sprintu lub skradania.",
+      "category": "movement",
+      "subcategory": "Pojazdy i Środowisko",
+      "tier": "hud",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "intensity": 70,
+        "opacity": 90,
+        "color": "#38bdf8"
+      }
+    },
+    {
+      "id": "mov-user-profile",
+      "name": "Profil ruchu",
+      "description": "Zapisuje preferowane tryby ruchu oddzielnie dla każdego profilu.",
+      "category": "movement",
+      "subcategory": "Pojazdy i Środowisko",
+      "tier": "analytics",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "intensity": 70,
+        "opacity": 90,
+        "color": "#38bdf8"
+      }
+    },
+    {
+      "id": "vis-sky-customizer",
+      "name": "Sky Customizer",
+      "description": "Główny kontroler warstw nieba, gradientów horyzontu i jasności gwiazd.",
+      "category": "visuals",
+      "subcategory": "System Nieba",
+      "tier": "render",
+      "enabled": true,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "intensity": 75,
+        "opacity": 85,
+        "color": "#8b5cf6"
+      }
+    },
+    {
+      "id": "vis-sky-custom",
+      "name": "Niestandardowe niebo",
+      "description": "Własna paleta zenitu, horyzontu i przejść zmierzchu.",
+      "category": "visuals",
+      "subcategory": "System Nieba",
+      "tier": "render",
+      "enabled": true,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "intensity": 75,
+        "opacity": 85,
+        "color": "#8b5cf6"
+      }
+    },
+    {
+      "id": "vis-sky-galaxy",
+      "name": "Galaxy Sky",
+      "description": "Głęboka galaktyka spiralna obracająca się nad światem gry.",
+      "category": "visuals",
+      "subcategory": "System Nieba",
+      "tier": "render",
+      "enabled": true,
+      "keybind": null,
+      "favorite": true,
+      "settings": {
+        "intensity": 75,
+        "opacity": 85,
+        "color": "#8b5cf6"
+      }
+    },
+    {
+      "id": "vis-sky-nebula",
+      "name": "Mgławica Niebo",
+      "description": "Fioletowo-cyjanowe chmury mgławicowe o płynnej przezroczystości.",
+      "category": "visuals",
+      "subcategory": "System Nieba",
+      "tier": "render",
+      "enabled": true,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "intensity": 75,
+        "opacity": 85,
+        "color": "#8b5cf6"
+      }
+    },
+    {
+      "id": "vis-sky-sunset",
+      "name": "Niebo o zachodzie słońca",
+      "description": "Ciepły horyzont przechodzący w głęboki indygo i ametyst.",
+      "category": "visuals",
+      "subcategory": "System Nieba",
+      "tier": "render",
+      "enabled": true,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "intensity": 75,
+        "opacity": 85,
+        "color": "#8b5cf6"
+      }
+    },
+    {
+      "id": "vis-sky-sunrise",
+      "name": "Wschód słońca nad niebem",
+      "description": "Rozświetlona paleta poranna bez oślepiającego kontrastu.",
+      "category": "visuals",
+      "subcategory": "System Nieba",
+      "tier": "render",
+      "enabled": true,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "intensity": 75,
+        "opacity": 85,
+        "color": "#8b5cf6"
+      }
+    },
+    {
+      "id": "vis-sky-night",
+      "name": "Nocne niebo",
+      "description": "Wyostrzony nocny kontrast z krystalicznie czystą sferą gwiazd.",
+      "category": "visuals",
+      "subcategory": "System Nieba",
+      "tier": "render",
+      "enabled": true,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "intensity": 75,
+        "opacity": 85,
+        "color": "#8b5cf6"
+      }
+    },
+    {
+      "id": "vis-sky-aurora",
+      "name": "Niebo zorzy polarnej",
+      "description": "Delikatne falujące pasma zorzy w kolorze cyjanu i fioletu.",
+      "category": "visuals",
+      "subcategory": "System Nieba",
+      "tier": "render",
+      "enabled": true,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "intensity": 75,
+        "opacity": 85,
+        "color": "#8b5cf6"
+      }
+    },
+    {
+      "id": "vis-sky-cosmic",
+      "name": "Kosmiczne Niebo",
+      "description": "Połączenie gwiezdnego pyłu, głębokiej czerni i poświaty mgławicy.",
+      "category": "visuals",
+      "subcategory": "System Nieba",
+      "tier": "render",
+      "enabled": true,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "intensity": 75,
+        "opacity": 85,
+        "color": "#8b5cf6"
+      }
+    },
+    {
+      "id": "vis-sky-animated",
+      "name": "Animowane niebo",
+      "description": "Płynna rotacja oraz pulsowanie warstw atmosferycznych.",
+      "category": "visuals",
+      "subcategory": "System Nieba",
+      "tier": "render",
+      "enabled": true,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "intensity": 75,
+        "opacity": 85,
+        "color": "#8b5cf6"
+      }
+    },
+    {
+      "id": "vis-sky-rainbow",
+      "name": "Tęczowe niebo",
+      "description": "Spektralny gradient zmieniający barwę w łagodnym cyklu.",
+      "category": "visuals",
+      "subcategory": "System Nieba",
+      "tier": "render",
+      "enabled": true,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "intensity": 75,
+        "opacity": 85,
+        "color": "#8b5cf6"
+      }
+    },
+    {
+      "id": "vis-sky-sun",
+      "name": "Niestandardowy Sun",
+      "description": "Minimalistyczna tarcza słoneczna z miękką aureolą świetlną.",
+      "category": "visuals",
+      "subcategory": "System Nieba",
+      "tier": "render",
+      "enabled": true,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "intensity": 75,
+        "opacity": 85,
+        "color": "#8b5cf6"
+      }
+    },
+    {
+      "id": "vis-sky-moon",
+      "name": "Niestandardowy Księżyc",
+      "description": "Kosmiczny księżyc o wyraźnych fazach i chłodnej poświacie.",
+      "category": "visuals",
+      "subcategory": "System Nieba",
+      "tier": "render",
+      "enabled": true,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "intensity": 75,
+        "opacity": 85,
+        "color": "#8b5cf6"
+      }
+    },
+    {
+      "id": "vis-sky-starfield",
+      "name": "Gwiezdne Pole",
+      "description": "Gęstsze pole gwiazd z regulacją rozmiaru i migotania.",
+      "category": "visuals",
+      "subcategory": "System Nieba",
+      "tier": "render",
+      "enabled": true,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "intensity": 75,
+        "opacity": 85,
+        "color": "#8b5cf6"
+      }
+    },
+    {
+      "id": "vis-sky-shooting-stars",
+      "name": "Spadające gwiazdy",
+      "description": "Okazyjne smugi meteorów przemykające przez nocny firmament.",
+      "category": "visuals",
+      "subcategory": "System Nieba",
+      "tier": "render",
+      "enabled": true,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "intensity": 75,
+        "opacity": 85,
+        "color": "#8b5cf6"
+      }
+    },
+    {
+      "id": "vis-sky-constellations",
+      "name": "Konstelacje",
+      "description": "Geometryczne połączenia najjaśniejszych gwiazd w subtelnych liniach.",
+      "category": "visuals",
+      "subcategory": "System Nieba",
+      "tier": "render",
+      "enabled": true,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "intensity": 75,
+        "opacity": 85,
+        "color": "#8b5cf6"
+      }
+    },
+    {
+      "id": "vis-sky-clouds",
+      "name": "Niestandardowe chmury",
+      "description": "Zmiana wysokości, gęstości i barwy chmur wolumetrycznych.",
+      "category": "visuals",
+      "subcategory": "System Nieba",
+      "tier": "render",
+      "enabled": true,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "intensity": 75,
+        "opacity": 85,
+        "color": "#8b5cf6"
+      }
+    },
+    {
+      "id": "vis-sky-cloud-anim",
+      "name": "Animacje chmur",
+      "description": "Płynny dryf chmur z synchronizacją z motywem klienta.",
+      "category": "visuals",
+      "subcategory": "System Nieba",
+      "tier": "render",
+      "enabled": true,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "intensity": 75,
+        "opacity": 85,
+        "color": "#8b5cf6"
+      }
+    },
+    {
+      "id": "vis-sky-weather",
+      "name": "Niestandardowa pogoda",
+      "description": "Lokalny podgląd pogody po stronie klienta (bez ingerencji w serwer).",
+      "category": "visuals",
+      "subcategory": "System Nieba",
+      "tier": "render",
+      "enabled": true,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "intensity": 75,
+        "opacity": 85,
+        "color": "#8b5cf6"
+      }
+    },
+    {
+      "id": "vis-sky-weather-fx",
+      "name": "Cząsteczki pogodowe",
+      "description": "Minimalistyczny deszcz i śnieg nieobciążający widoczności w PvP.",
+      "category": "visuals",
+      "subcategory": "System Nieba",
+      "tier": "render",
+      "enabled": true,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "intensity": 75,
+        "opacity": 85,
+        "color": "#8b5cf6"
+      }
+    },
+    {
+      "id": "vis-gfx-bloom",
+      "name": "Bloom",
+      "description": "Delikatna poświata jasnych źródeł światła i akcentów neonowych.",
+      "category": "visuals",
+      "subcategory": "Grafika",
+      "tier": "render",
+      "enabled": true,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "intensity": 65,
+        "opacity": 80,
+        "color": "#38bdf8"
+      }
+    },
+    {
+      "id": "vis-gfx-motion-blur",
+      "name": "Rozmycie w ruchu",
+      "description": "Opcjonalne wygładzenie kadrów przy gwałtownych obrotach kamery.",
+      "category": "visuals",
+      "subcategory": "Grafika",
+      "tier": "render",
+      "enabled": true,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "intensity": 65,
+        "opacity": 80,
+        "color": "#38bdf8"
+      }
+    },
+    {
+      "id": "vis-gfx-dyn-light",
+      "name": "Dynamiczne oświetlenie",
+      "description": "Rozjaśnia okolicę przy trzymaniu pochodni lub świecących przedmiotów.",
+      "category": "visuals",
+      "subcategory": "Grafika",
+      "tier": "render",
+      "enabled": true,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "intensity": 65,
+        "opacity": 80,
+        "color": "#38bdf8"
+      }
+    },
+    {
+      "id": "vis-gfx-custom-fog",
+      "name": "Niestandardowa mgła",
+      "description": "Precyzyjna regulacja dystansu początkowego i końcowego mgły.",
+      "category": "visuals",
+      "subcategory": "Grafika",
+      "tier": "render",
+      "enabled": true,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "intensity": 65,
+        "opacity": 80,
+        "color": "#38bdf8"
+      }
+    },
+    {
+      "id": "vis-gfx-color-fog",
+      "name": "Kolorowa mgła",
+      "description": "Dopasowanie barwy mgły do aktywnego motywu kosmicznego.",
+      "category": "visuals",
+      "subcategory": "Grafika",
+      "tier": "render",
+      "enabled": true,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "intensity": 65,
+        "opacity": 80,
+        "color": "#38bdf8"
+      }
+    },
+    {
+      "id": "vis-gfx-ambient-fx",
+      "name": "Cząsteczki otoczenia",
+      "description": "Delikatny pył świetlny unoszący się wokół gracza.",
+      "category": "visuals",
+      "subcategory": "Grafika",
+      "tier": "render",
+      "enabled": true,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "intensity": 65,
+        "opacity": 80,
+        "color": "#38bdf8"
+      }
+    },
+    {
+      "id": "vis-gfx-cosmic-fx",
+      "name": "Cząsteczki Kosmiczne",
+      "description": "Drobne iskry fioletu i cyjanu podkreślające klimat klienta.",
+      "category": "visuals",
+      "subcategory": "Grafika",
+      "tier": "render",
+      "enabled": true,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "intensity": 65,
+        "opacity": 80,
+        "color": "#38bdf8"
+      }
+    },
+    {
+      "id": "vis-gfx-rainbow-fx",
+      "name": "Tęczowe Cząsteczki",
+      "description": "Spektralne akcenty cząsteczkowe dla presetów wizualnych.",
+      "category": "visuals",
+      "subcategory": "Grafika",
+      "tier": "render",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "intensity": 65,
+        "opacity": 80,
+        "color": "#38bdf8"
+      }
+    },
+    {
+      "id": "vis-gfx-trails",
+      "name": "Szlaki",
+      "description": "Subtelny ślad lotu strzał, pereł i uderzeń broni.",
+      "category": "visuals",
+      "subcategory": "Grafika",
+      "tier": "render",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "intensity": 65,
+        "opacity": 80,
+        "color": "#38bdf8"
+      }
+    },
+    {
+      "id": "vis-gfx-custom-fx",
+      "name": "Dostosowywanie efektów",
+      "description": "Globalny mnożnik liczby i czasu życia cząsteczek.",
+      "category": "visuals",
+      "subcategory": "Grafika",
+      "tier": "render",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "intensity": 65,
+        "opacity": 80,
+        "color": "#38bdf8"
+      }
+    },
+    {
+      "id": "vis-gfx-damage-fx",
+      "name": "Cząsteczki uszkadzające",
+      "description": "Wyraźniejsze cząsteczki potwierdzające trafienie celu.",
+      "category": "visuals",
+      "subcategory": "Grafika",
+      "tier": "render",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "intensity": 65,
+        "opacity": 80,
+        "color": "#38bdf8"
+      }
+    },
+    {
+      "id": "vis-gfx-crit-fx",
+      "name": "Krytyczne cząsteczki",
+      "description": "Zróżnicowany kolor i kształt cząsteczek przy ciosie krytycznym.",
+      "category": "visuals",
+      "subcategory": "Grafika",
+      "tier": "render",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "intensity": 65,
+        "opacity": 80,
+        "color": "#38bdf8"
+      }
+    },
+    {
+      "id": "vis-gfx-enchant-fx",
+      "name": "Efekty zaklęcia",
+      "description": "Własna barwa połysku (glint) na zaklętej broni i zbroi.",
+      "category": "visuals",
+      "subcategory": "Grafika",
+      "tier": "render",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "intensity": 65,
+        "opacity": 80,
+        "color": "#38bdf8"
+      }
+    },
+    {
+      "id": "vis-gfx-item-glint",
+      "name": "Połysk przedmiotów",
+      "description": "Regulacja intensywności odbicia na przedmiotach w ręku.",
+      "category": "visuals",
+      "subcategory": "Grafika",
+      "tier": "render",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "intensity": 65,
+        "opacity": 80,
+        "color": "#38bdf8"
+      }
+    },
+    {
+      "id": "vis-gfx-water",
+      "name": "Woda niestandardowa",
+      "description": "Głębszy, przejrzysty odcień wody z czystą linią brzegu.",
+      "category": "visuals",
+      "subcategory": "Grafika",
+      "tier": "render",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "intensity": 65,
+        "opacity": 80,
+        "color": "#38bdf8"
+      }
+    },
+    {
+      "id": "vis-gfx-water-ref",
+      "name": "Odbicia w wodzie",
+      "description": "Uproszczone odbicie nieba kosmicznego na powierzchni zbiorników.",
+      "category": "visuals",
+      "subcategory": "Grafika",
+      "tier": "render",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "intensity": 65,
+        "opacity": 80,
+        "color": "#38bdf8"
+      }
+    },
+    {
+      "id": "vis-gfx-lava",
+      "name": "Niestandardowa Lawa",
+      "description": "Zredukowany kontrast i własna barwa poświaty lawy.",
+      "category": "visuals",
+      "subcategory": "Grafika",
+      "tier": "render",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "intensity": 65,
+        "opacity": 80,
+        "color": "#38bdf8"
+      }
+    },
+    {
+      "id": "vis-gfx-shading",
+      "name": "Niestandardowe cieniowanie",
+      "description": "Łagodne podbicie głębi cieni bez utraty FPS.",
+      "category": "visuals",
+      "subcategory": "Grafika",
+      "tier": "render",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "intensity": 65,
+        "opacity": 80,
+        "color": "#38bdf8"
+      }
+    },
+    {
+      "id": "vis-gfx-outline",
+      "name": "Efekty konturu",
+      "description": "Cienki obrys wskazywanego bloku dopasowany do koloru motywu.",
+      "category": "visuals",
+      "subcategory": "Grafika",
+      "tier": "render",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "intensity": 65,
+        "opacity": 80,
+        "color": "#38bdf8"
+      }
+    },
+    {
+      "id": "vis-gfx-shader-ctrl",
+      "name": "Sterowanie shaderami",
+      "description": "Szybki przełącznik jakości post-processingu dla trybu FPS.",
+      "category": "visuals",
+      "subcategory": "Grafika",
+      "tier": "render",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "intensity": 65,
+        "opacity": 80,
+        "color": "#38bdf8"
+      }
+    },
+    {
+      "id": "vis-esp-player",
+      "name": "Odtwarzacz ESP",
+      "description": "Przejrzysta ramka i akcent widoczności wokół graczy.",
+      "category": "visuals",
+      "subcategory": "ESP i encje",
+      "tier": "render",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "range": 64,
+        "opacity": 85,
+        "color": "#a855f7"
+      }
+    },
+    {
+      "id": "vis-esp-item",
+      "name": "Element ESP",
+      "description": "Podświetla leżące przedmioty oraz ułatwia odnajdywanie lootu.",
+      "category": "visuals",
+      "subcategory": "ESP i encje",
+      "tier": "render",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "range": 64,
+        "opacity": 85,
+        "color": "#a855f7"
+      }
+    },
+    {
+      "id": "vis-esp-mob",
+      "name": "Mob ESP",
+      "description": "Oznacza neutralne i wrogie moby w zasięgu renderowania.",
+      "category": "visuals",
+      "subcategory": "ESP i encje",
+      "tier": "render",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "range": 64,
+        "opacity": 85,
+        "color": "#a855f7"
+      }
+    },
+    {
+      "id": "vis-esp-chest",
+      "name": "Skrzynia ESP",
+      "description": "Wyróżnia skrzynie, beczki i shulker boxy w otoczeniu.",
+      "category": "visuals",
+      "subcategory": "ESP i encje",
+      "tier": "render",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "range": 64,
+        "opacity": 85,
+        "color": "#a855f7"
+      }
+    },
+    {
+      "id": "vis-esp-entity",
+      "name": "Jednostka ESP",
+      "description": "Ogólny moduł filtrujący dla dowolnych typów encji.",
+      "category": "visuals",
+      "subcategory": "ESP i encje",
+      "tier": "render",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "range": 64,
+        "opacity": 85,
+        "color": "#a855f7"
+      }
+    },
+    {
+      "id": "vis-esp-nametags",
+      "name": "Etykiety z nazwami",
+      "description": "Czytelne tabliczki z nazwą, HP i dystansem gracza.",
+      "category": "visuals",
+      "subcategory": "ESP i encje",
+      "tier": "render",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "range": 64,
+        "opacity": 85,
+        "color": "#a855f7"
+      }
+    },
+    {
+      "id": "vis-esp-health",
+      "name": "Paski zdrowia",
+      "description": "Kompaktowe paski HP renderowane nad przeciwnikami.",
+      "category": "visuals",
+      "subcategory": "ESP i encje",
+      "tier": "render",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "range": 64,
+        "opacity": 85,
+        "color": "#a855f7"
+      }
+    },
+    {
+      "id": "vis-esp-armor",
+      "name": "Wyświetlacz Armor",
+      "description": "Miniaturowe ikony założonej zbroi obok etykiety gracza.",
+      "category": "visuals",
+      "subcategory": "ESP i encje",
+      "tier": "render",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "range": 64,
+        "opacity": 85,
+        "color": "#a855f7"
+      }
+    },
+    {
+      "id": "vis-esp-distance",
+      "name": "Etykiety odległości",
+      "description": "Dokładny dystans w metrach z formatowaniem stałoszerokościowym.",
+      "category": "visuals",
+      "subcategory": "ESP i encje",
+      "tier": "render",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "range": 64,
+        "opacity": 85,
+        "color": "#a855f7"
+      }
+    },
+    {
+      "id": "vis-esp-highlights",
+      "name": "Najważniejsze elementy",
+      "description": "Wyróżnia kluczowe obiekty w magazynach i arenach.",
+      "category": "visuals",
+      "subcategory": "ESP i encje",
+      "tier": "render",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "range": 64,
+        "opacity": 85,
+        "color": "#a855f7"
+      }
+    },
+    {
+      "id": "vis-esp-glow",
+      "name": "Świecenie encji",
+      "description": "Subtelny efekt obrysu świetlnego dopasowany do motywu.",
+      "category": "visuals",
+      "subcategory": "ESP i encje",
+      "tier": "render",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "range": 64,
+        "opacity": 85,
+        "color": "#a855f7"
+      }
+    },
+    {
+      "id": "vis-esp-tracers",
+      "name": "Znaczniki",
+      "description": "Cienkie linie kierunkowe prowadzące do oznaczonych celów.",
+      "category": "visuals",
+      "subcategory": "ESP i encje",
+      "tier": "render",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "range": 64,
+        "opacity": 85,
+        "color": "#a855f7"
+      }
+    },
+    {
+      "id": "vis-esp-skeleton",
+      "name": "Szkielet ESP",
+      "description": "Minimalistyczna siatka pozy postaci ułatwiająca ocenę kierunku.",
+      "category": "visuals",
+      "subcategory": "ESP i encje",
+      "tier": "render",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "range": 64,
+        "opacity": 85,
+        "color": "#a855f7"
+      }
+    },
+    {
+      "id": "vis-esp-pole",
+      "name": "Biegun ESP",
+      "description": "Pionowy wskaźnik położenia dla odległych punktów zainteresowania.",
+      "category": "visuals",
+      "subcategory": "ESP i encje",
+      "tier": "render",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "range": 64,
+        "opacity": 85,
+        "color": "#a855f7"
+      }
+    },
+    {
+      "id": "vis-esp-2d",
+      "name": "2D ESP",
+      "description": "Lekka projekcja prostokątna 2D oszczędzająca zasoby GPU.",
+      "category": "visuals",
+      "subcategory": "ESP i encje",
+      "tier": "render",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "range": 64,
+        "opacity": 85,
+        "color": "#a855f7"
+      }
+    },
+    {
+      "id": "vis-esp-3d",
+      "name": "3D ESP",
+      "description": "Pełne bryły przestrzenne dla graczy, skrzyń i kryształów.",
+      "category": "visuals",
+      "subcategory": "ESP i encje",
+      "tier": "render",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "range": 64,
+        "opacity": 85,
+        "color": "#a855f7"
+      }
+    },
+    {
+      "id": "vis-esp-item-tags",
+      "name": "Etykiety elementów",
+      "description": "Wyświetla nazwę oraz liczbę sztuk w stosie leżącego przedmiotu.",
+      "category": "visuals",
+      "subcategory": "ESP i encje",
+      "tier": "render",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "range": 64,
+        "opacity": 85,
+        "color": "#a855f7"
+      }
+    },
+    {
+      "id": "vis-esp-opened",
+      "name": "Podświetlenie otwartych",
+      "description": "Oznacza skrzynie sprawdzone wcześniej w bieżącej sesji.",
+      "category": "visuals",
+      "subcategory": "ESP i encje",
+      "tier": "render",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "range": 64,
+        "opacity": 85,
+        "color": "#a855f7"
+      }
+    },
+    {
+      "id": "vis-esp-storage",
+      "name": "Podświetlenie magazynów",
+      "description": "Rozróżnia kolory skrzyń, ender chestów, pieców i lejków.",
+      "category": "visuals",
+      "subcategory": "ESP i encje",
+      "tier": "render",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "range": 64,
+        "opacity": 85,
+        "color": "#a855f7"
+      }
+    },
+    {
+      "id": "vis-esp-arrows",
+      "name": "Kierunkowskazy",
+      "description": "Dyskretne strzałki przy krawędzi ekranu dla celów poza kadrem.",
+      "category": "visuals",
+      "subcategory": "ESP i encje",
+      "tier": "render",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "range": 64,
+        "opacity": 85,
+        "color": "#a855f7"
+      }
+    },
+    {
+      "id": "vis-ext-fullbright",
+      "name": "Fullbright",
+      "description": "Maksymalna jasność w jaskiniach i w nocy dzięki gamma mixin.",
+      "category": "visuals",
+      "subcategory": "Dodatkowe",
+      "tier": "hook",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "intensity": 80,
+        "opacity": 90
+      }
+    },
+    {
+      "id": "vis-ext-crosshair",
+      "name": "Niestandardowy celownik",
+      "description": "Własny kształt krzyżyka, kropki lub okręgu z pełną kalibracją.",
+      "category": "visuals",
+      "subcategory": "Dodatkowe",
+      "tier": "render",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "intensity": 80,
+        "opacity": 90
+      }
+    },
+    {
+      "id": "vis-ext-crosshair-anim",
+      "name": "Animacja celownika",
+      "description": "Płynne rozszerzanie przy ruchu i skoku postaci.",
+      "category": "visuals",
+      "subcategory": "Dodatkowe",
+      "tier": "render",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "intensity": 80,
+        "opacity": 90
+      }
+    },
+    {
+      "id": "vis-ext-hurt-tint",
+      "name": "Odcień uszkodzenia",
+      "description": "Dopasowana barwa błysku trafienia zamiast domyślnej czerwieni.",
+      "category": "visuals",
+      "subcategory": "Dodatkowe",
+      "tier": "render",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "intensity": 80,
+        "opacity": 90
+      }
+    },
+    {
+      "id": "vis-ext-low-fire",
+      "name": "Niski ogień",
+      "description": "Obniża animację płomieni na ekranie dla lepszej widoczności w PvP.",
+      "category": "visuals",
+      "subcategory": "Dodatkowe",
+      "tier": "hook",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "intensity": 80,
+        "opacity": 90
+      }
+    },
+    {
+      "id": "vis-ext-hurt-cam",
+      "name": "Niestandardowa kamera Hurt",
+      "description": "Reguluje lub wyłącza wstrząs kamery przy otrzymaniu ciosu.",
+      "category": "visuals",
+      "subcategory": "Dodatkowe",
+      "tier": "render",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "intensity": 80,
+        "opacity": 90
+      }
+    },
+    {
+      "id": "vis-ext-smooth-cam",
+      "name": "Wygładzanie kamery",
+      "description": "Płynniejsza interpolacja ruchów kamery do nagrań i zrzutów.",
+      "category": "visuals",
+      "subcategory": "Dodatkowe",
+      "tier": "render",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "intensity": 80,
+        "opacity": 90
+      }
+    },
+    {
+      "id": "vis-ext-zoom",
+      "name": "Powiększenie",
+      "description": "Klasyczny zoom optyczny pod klawiszem C z płynnym przejściem.",
+      "category": "visuals",
+      "subcategory": "Dodatkowe",
+      "tier": "hook",
+      "enabled": false,
+      "keybind": "Z",
+      "favorite": false,
+      "settings": {
+        "intensity": 80,
+        "opacity": 90
+      }
+    },
+    {
+      "id": "vis-ext-fov",
+      "name": "Dostosowywanie pola widzenia",
+      "description": "Stały FOV niezależny od efektów prędkości i spowolnienia.",
+      "category": "visuals",
+      "subcategory": "Dodatkowe",
+      "tier": "render",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "intensity": 80,
+        "opacity": 90
+      }
+    },
+    {
+      "id": "vis-ext-vignette",
+      "name": "Subtelna winieta",
+      "description": "Lekkie przyciemnienie rogów ekranu dla głębszej kompozycji.",
+      "category": "visuals",
+      "subcategory": "Dodatkowe",
+      "tier": "render",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "intensity": 80,
+        "opacity": 90
+      }
+    },
+    {
+      "id": "vis-ext-no-bobbing",
+      "name": "Stabilizacja widoku",
+      "description": "Redukuje kołysanie ręki podczas biegu na arenach PvP.",
+      "category": "visuals",
+      "subcategory": "Dodatkowe",
+      "tier": "render",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "intensity": 80,
+        "opacity": 90
+      }
+    },
+    {
+      "id": "vis-ext-settings",
+      "name": "Ustawienia wizualne",
+      "description": "Globalny preset balansu między jakością kosmiczną a płynnością FPS.",
+      "category": "visuals",
+      "subcategory": "Dodatkowe",
+      "tier": "render",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "intensity": 80,
+        "opacity": 90
+      }
+    },
+    {
+      "id": "plr-game-hud",
+      "name": "HUD gry",
+      "description": "Kontroluje widoczność podstawowych elementów statusu gracza.",
+      "category": "player",
+      "subcategory": "Status",
+      "tier": "hud",
+      "enabled": true,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "opacity": 90,
+        "color": "#c084fc"
+      }
+    },
+    {
+      "id": "plr-health-hud",
+      "name": "HUD zdrowia",
+      "description": "Czytelna wartość HP oraz absorpcji w formacie liczbowym.",
+      "category": "player",
+      "subcategory": "Status",
+      "tier": "hud",
+      "enabled": true,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "opacity": 90,
+        "color": "#c084fc"
+      }
+    },
+    {
+      "id": "plr-armor-ui",
+      "name": "Interfejs użytkownika pancerza",
+      "description": "Podgląd ikon pancerza oraz procentowej trwałości obok paska.",
+      "category": "player",
+      "subcategory": "Status",
+      "tier": "hud",
+      "enabled": true,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "opacity": 90,
+        "color": "#c084fc"
+      }
+    },
+    {
+      "id": "plr-hunger-hud",
+      "name": "HUD głodu",
+      "description": "Minimalistyczny pasek głodu z podglądem wartości regeneracji.",
+      "category": "player",
+      "subcategory": "Status",
+      "tier": "hud",
+      "enabled": true,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "opacity": 90,
+        "color": "#c084fc"
+      }
+    },
+    {
+      "id": "plr-saturation-hud",
+      "name": "HUD nasycenia",
+      "description": "Wyświetla ukryty pasek nasycenia pokarmem.",
+      "category": "player",
+      "subcategory": "Status",
+      "tier": "hud",
+      "enabled": true,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "opacity": 90,
+        "color": "#c084fc"
+      }
+    },
+    {
+      "id": "plr-potion-ui",
+      "name": "Interfejs mikstury",
+      "description": "Zestaw aktywnych efektów z odliczaniem sekund.",
+      "category": "player",
+      "subcategory": "Status",
+      "tier": "hud",
+      "enabled": true,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "opacity": 90,
+        "color": "#c084fc"
+      }
+    },
+    {
+      "id": "plr-effects-display",
+      "name": "Wyświetlanie efektów",
+      "description": "Kompaktowe ikony wzmacniające i ostrzeżenia o kończących się miksturach.",
+      "category": "player",
+      "subcategory": "Status",
+      "tier": "hud",
+      "enabled": true,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "opacity": 90,
+        "color": "#c084fc"
+      }
+    },
+    {
+      "id": "plr-inventory-hud",
+      "name": "Interfejs HUD ekwipunku",
+      "description": "Przezroczysty podgląd głównego plecaka bez otwierania okna.",
+      "category": "player",
+      "subcategory": "Ekwipunek",
+      "tier": "hud",
+      "enabled": true,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "opacity": 90,
+        "color": "#c084fc"
+      }
+    },
+    {
+      "id": "plr-armor-durability",
+      "name": "Trwałość pancerza",
+      "description": "Dokładna liczba pozostałych użyć każdej części zbroi.",
+      "category": "player",
+      "subcategory": "Ekwipunek",
+      "tier": "hud",
+      "enabled": true,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "opacity": 90,
+        "color": "#c084fc"
+      }
+    },
+    {
+      "id": "plr-item-durability",
+      "name": "Trwałość przedmiotu",
+      "description": "Pokazuje stan narzędzia trzymanego w ręce głównej.",
+      "category": "player",
+      "subcategory": "Ekwipunek",
+      "tier": "hud",
+      "enabled": true,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "opacity": 90,
+        "color": "#c084fc"
+      }
+    },
+    {
+      "id": "plr-gear-display",
+      "name": "Wyświetlacz sprzętu",
+      "description": "Łączny podgląd ręki głównej, drugiej ręki i pancerza.",
+      "category": "player",
+      "subcategory": "Ekwipunek",
+      "tier": "hud",
+      "enabled": true,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "opacity": 90,
+        "color": "#c084fc"
+      }
+    },
+    {
+      "id": "plr-totem-counter",
+      "name": "Licznik totemów",
+      "description": "Zlicza wszystkie Totemy Nieśmiertelności w ekwipunku.",
+      "category": "player",
+      "subcategory": "Liczniki",
+      "tier": "hud",
+      "enabled": true,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "opacity": 90,
+        "color": "#c084fc"
+      }
+    },
+    {
+      "id": "plr-pearl-counter",
+      "name": "Licznik Pereł",
+      "description": "Wyświetla łączną liczbę Pereł Kresu pod ręką.",
+      "category": "player",
+      "subcategory": "Liczniki",
+      "tier": "hud",
+      "enabled": true,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "opacity": 90,
+        "color": "#c084fc"
+      }
+    },
+    {
+      "id": "plr-gapple-counter",
+      "name": "Licznik Złotych Jabłek",
+      "description": "Rozdziela zwykłe i zaklęte złote jabłka.",
+      "category": "player",
+      "subcategory": "Liczniki",
+      "tier": "hud",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "opacity": 90,
+        "color": "#c084fc"
+      }
+    },
+    {
+      "id": "plr-arrow-counter",
+      "name": "Licznik strzałek",
+      "description": "Pokazuje zapas strzał w tym strzał z efektami.",
+      "category": "player",
+      "subcategory": "Liczniki",
+      "tier": "hud",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "opacity": 90,
+        "color": "#c084fc"
+      }
+    },
+    {
+      "id": "plr-clock-hud",
+      "name": "HUD zegara",
+      "description": "Lokalny czas systemowy i godzina w świecie gry.",
+      "category": "player",
+      "subcategory": "Sesja",
+      "tier": "hud",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "opacity": 90,
+        "color": "#c084fc"
+      }
+    },
+    {
+      "id": "plr-stopwatch",
+      "name": "Stoper",
+      "description": "Ręczny stoper do pomiaru czasu rundy lub przejścia trasy.",
+      "category": "player",
+      "subcategory": "Sesja",
+      "tier": "analytics",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "opacity": 90,
+        "color": "#c084fc"
+      }
+    },
+    {
+      "id": "plr-session-counter",
+      "name": "Licznik sesji",
+      "description": "Monitoruje czas spędzony od uruchomienia klienta.",
+      "category": "player",
+      "subcategory": "Sesja",
+      "tier": "hud",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "opacity": 90,
+        "color": "#c084fc"
+      }
+    },
+    {
+      "id": "plr-playtime-counter",
+      "name": "Licznik czasu gry",
+      "description": "Łączny czas gry zapisywany lokalnie per profil.",
+      "category": "player",
+      "subcategory": "Sesja",
+      "tier": "analytics",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "opacity": 90,
+        "color": "#c084fc"
+      }
+    },
+    {
+      "id": "plr-game-stats",
+      "name": "Statystyki gry",
+      "description": "Zestawienie zabójstw, zgonów oraz stosunku K/D bieżącej sesji.",
+      "category": "player",
+      "subcategory": "Sesja",
+      "tier": "analytics",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "opacity": 90,
+        "color": "#c084fc"
+      }
+    },
+    {
+      "id": "plr-fps-display",
+      "name": "Wyświetl FPS",
+      "description": "Płynny pomiar klatek na sekundę z opcjonalnym minimum 1%.",
+      "category": "player",
+      "subcategory": "Telemetria",
+      "tier": "hud",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "opacity": 90,
+        "color": "#c084fc"
+      }
+    },
+    {
+      "id": "plr-ping-display",
+      "name": "Ping Display",
+      "description": "Opóźnienie połączenia z bieżącym serwerem w milisekundach.",
+      "category": "player",
+      "subcategory": "Telemetria",
+      "tier": "hud",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "opacity": 90,
+        "color": "#c084fc"
+      }
+    },
+    {
+      "id": "plr-server-info",
+      "name": "Informacje o serwerze",
+      "description": "Nazwa, adres, wersja protokołu i szacowane TPS serwera.",
+      "category": "player",
+      "subcategory": "Telemetria",
+      "tier": "hud",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "opacity": 90,
+        "color": "#c084fc"
+      }
+    },
+    {
+      "id": "plr-biome-info",
+      "name": "Informacje o biomie",
+      "description": "Nazwa aktualnego biomu oraz wysokość nad poziomem morza.",
+      "category": "player",
+      "subcategory": "Telemetria",
+      "tier": "hud",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "opacity": 90,
+        "color": "#c084fc"
+      }
+    },
+    {
+      "id": "plr-status-alerts",
+      "name": "Powiadomienia o statusie",
+      "description": "Dyskretne ostrzeżenia o niskim pancerzu, głodzie lub tlenie.",
+      "category": "player",
+      "subcategory": "Telemetria",
+      "tier": "hud",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "opacity": 90,
+        "color": "#c084fc"
+      }
+    },
+    {
+      "id": "wld-coords",
+      "name": "Współrzędne",
+      "description": "Zapisuje i formatuje bieżące pozycje X, Y, Z.",
+      "category": "world",
+      "subcategory": "Nawigacja",
+      "tier": "hud",
+      "enabled": true,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "intensity": 70,
+        "opacity": 88,
+        "color": "#22d3ee"
+      }
+    },
+    {
+      "id": "wld-biome-finder",
+      "name": "Wyszukiwarka biomów",
+      "description": "Historia odwiedzonych biomów wraz ze znacznikami odległości.",
+      "category": "world",
+      "subcategory": "Nawigacja",
+      "tier": "analytics",
+      "enabled": true,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "intensity": 70,
+        "opacity": 88,
+        "color": "#22d3ee"
+      }
+    },
+    {
+      "id": "wld-world-info",
+      "name": "Informacje ze świata",
+      "description": "Typ wymiaru, poziom trudności oraz czas istnienia świata.",
+      "category": "world",
+      "subcategory": "Informacje",
+      "tier": "hud",
+      "enabled": true,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "intensity": 70,
+        "opacity": 88,
+        "color": "#22d3ee"
+      }
+    },
+    {
+      "id": "wld-time-display",
+      "name": "Wyświetlacz czasu",
+      "description": "Pokazuje fazę dnia oraz liczbę dni w świecie.",
+      "category": "world",
+      "subcategory": "Informacje",
+      "tier": "hud",
+      "enabled": true,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "intensity": 70,
+        "opacity": 88,
+        "color": "#22d3ee"
+      }
+    },
+    {
+      "id": "wld-weather-ind",
+      "name": "Wskaźnik pogody",
+      "description": "Czytelna informacja o pogodzie w bieżącym biomie.",
+      "category": "world",
+      "subcategory": "Informacje",
+      "tier": "hud",
+      "enabled": true,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "intensity": 70,
+        "opacity": 88,
+        "color": "#22d3ee"
+      }
+    },
+    {
+      "id": "wld-compass",
+      "name": "Kompas kierunkowy",
+      "description": "Górny pasek azymutu z zaznaczonymi punktami nawigacyjnymi.",
+      "category": "world",
+      "subcategory": "Nawigacja",
+      "tier": "hud",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "intensity": 70,
+        "opacity": 88,
+        "color": "#22d3ee"
+      }
+    },
+    {
+      "id": "wld-waypoints",
+      "name": "Punkty zwrotne",
+      "description": "Szybkie tworzenie i wyświetlanie znaczników w przestrzeni 3D.",
+      "category": "world",
+      "subcategory": "Nawigacja",
+      "tier": "render",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "intensity": 70,
+        "opacity": 88,
+        "color": "#22d3ee"
+      }
+    },
+    {
+      "id": "wld-waypoint-mgr",
+      "name": "Menedżer punktów",
+      "description": "Zarządzanie grupami punktów dla Overworld, Nether i End.",
+      "category": "world",
+      "subcategory": "Nawigacja",
+      "tier": "analytics",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "intensity": 70,
+        "opacity": 88,
+        "color": "#22d3ee"
+      }
+    },
+    {
+      "id": "wld-distance-calc",
+      "name": "Kalkulator odległości",
+      "description": "Przelicza dystans między pozycją gracza a wybranym punktem.",
+      "category": "world",
+      "subcategory": "Nawigacja",
+      "tier": "analytics",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "intensity": 70,
+        "opacity": 88,
+        "color": "#22d3ee"
+      }
+    },
+    {
+      "id": "wld-block-info",
+      "name": "Blokowanie informacji",
+      "description": "Krótka karta z nazwą i właściwościami wskazywanego bloku.",
+      "category": "world",
+      "subcategory": "Informacje",
+      "tier": "hud",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "intensity": 70,
+        "opacity": 88,
+        "color": "#22d3ee"
+      }
+    },
+    {
+      "id": "wld-block-counter",
+      "name": "Licznik bloków",
+      "description": "Pomocniczy licznik postawionych i zniszczonych bloków.",
+      "category": "world",
+      "subcategory": "Informacje",
+      "tier": "analytics",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "intensity": 70,
+        "opacity": 88,
+        "color": "#22d3ee"
+      }
+    },
+    {
+      "id": "wld-chunk-borders",
+      "name": "Obramowania fragmentów",
+      "description": "Wyraziste, dopasowane do motywu granice chunków 16×16.",
+      "category": "world",
+      "subcategory": "Mapa i Chunki",
+      "tier": "render",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "intensity": 70,
+        "opacity": 88,
+        "color": "#22d3ee"
+      }
+    },
+    {
+      "id": "wld-redstone-info",
+      "name": "Informacje o sygnale",
+      "description": "Pokazuje siłę sygnału redstone na badanym bloku.",
+      "category": "world",
+      "subcategory": "Informacje",
+      "tier": "hud",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "intensity": 70,
+        "opacity": 88,
+        "color": "#22d3ee"
+      }
+    },
+    {
+      "id": "wld-spawn-info",
+      "name": "Informacje o spawnie",
+      "description": "Wskaźnik bezpiecznej strefy oraz poziomu światła dla mobów.",
+      "category": "world",
+      "subcategory": "Informacje",
+      "tier": "analytics",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "intensity": 70,
+        "opacity": 88,
+        "color": "#22d3ee"
+      }
+    },
+    {
+      "id": "wld-light-level",
+      "name": "Poziom jasności",
+      "description": "Liczbowy podgląd jasności bloków do ochrony baz.",
+      "category": "world",
+      "subcategory": "Mapa i Chunki",
+      "tier": "render",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "intensity": 70,
+        "opacity": 88,
+        "color": "#22d3ee"
+      }
+    },
+    {
+      "id": "wld-gen-info",
+      "name": "Informacje o generowaniu",
+      "description": "Numer regionu i aktualnie ładowane fragmenty świata.",
+      "category": "world",
+      "subcategory": "Mapa i Chunki",
+      "tier": "analytics",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "intensity": 70,
+        "opacity": 88,
+        "color": "#22d3ee"
+      }
+    },
+    {
+      "id": "wld-world-map",
+      "name": "Mapa świata",
+      "description": "Pełnoekranowa mapa odkrytych terenów z obsługą znaczników.",
+      "category": "world",
+      "subcategory": "Mapa i Chunki",
+      "tier": "hud",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "intensity": 70,
+        "opacity": 88,
+        "color": "#22d3ee"
+      }
+    },
+    {
+      "id": "wld-minimap",
+      "name": "Minimapa",
+      "description": "Kompaktowa mapa narożna z obrotem zgodnym z kamerą.",
+      "category": "world",
+      "subcategory": "Mapa i Chunki",
+      "tier": "hud",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "intensity": 70,
+        "opacity": 88,
+        "color": "#22d3ee"
+      }
+    },
+    {
+      "id": "wld-entity-counter",
+      "name": "Licznik encji",
+      "description": "Liczba wczytanych graczy, mobów i przedmiotów w zasięgu.",
+      "category": "world",
+      "subcategory": "Informacje",
+      "tier": "analytics",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "intensity": 70,
+        "opacity": 88,
+        "color": "#22d3ee"
+      }
+    },
+    {
+      "id": "wld-world-stats",
+      "name": "Statystyki światowe",
+      "description": "Zbiorczy raport sesji z podziałem na wymiary.",
+      "category": "world",
+      "subcategory": "Informacje",
+      "tier": "analytics",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "intensity": 70,
+        "opacity": 88,
+        "color": "#22d3ee"
+      }
+    },
+    {
+      "id": "utl-search",
+      "name": "Moduł wyszukiwania",
+      "description": "Globalna wyszukiwarka wszystkich modułów pod skrótem Ctrl+K.",
+      "category": "utility",
+      "subcategory": "System",
+      "tier": "hook",
+      "enabled": true,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "enabledLog": true,
+        "opacity": 92
+      }
+    },
+    {
+      "id": "utl-module-mgr",
+      "name": "Menedżer modułów",
+      "description": "Centralny rejestr stanów, priorytetów i zależności.",
+      "category": "utility",
+      "subcategory": "System",
+      "tier": "analytics",
+      "enabled": true,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "enabledLog": true,
+        "opacity": 92
+      }
+    },
+    {
+      "id": "utl-config-mgr",
+      "name": "Menedżer konfiguracji",
+      "description": "Automatyczne zapisywanie ustawień w formacie JSON.",
+      "category": "utility",
+      "subcategory": "System",
+      "tier": "hook",
+      "enabled": true,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "enabledLog": true,
+        "opacity": 92
+      }
+    },
+    {
+      "id": "utl-profile-mgr",
+      "name": "Menedżer profili",
+      "description": "Obsługa 10 presetów oraz własnych kopii profili.",
+      "category": "utility",
+      "subcategory": "System",
+      "tier": "hook",
+      "enabled": true,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "enabledLog": true,
+        "opacity": 92
+      }
+    },
+    {
+      "id": "utl-screenshot-mgr",
+      "name": "Menedżer zrzutów ekranu",
+      "description": "Szybki dostęp i katalogowanie screenshotów z gry.",
+      "category": "utility",
+      "subcategory": "Narzędzia",
+      "tier": "hook",
+      "enabled": true,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "enabledLog": true,
+        "opacity": 92
+      }
+    },
+    {
+      "id": "utl-replay-mgr",
+      "name": "Menedżer powtórek",
+      "description": "Organizuje nagrania i eksporty osi czasu starć.",
+      "category": "utility",
+      "subcategory": "Narzędzia",
+      "tier": "analytics",
+      "enabled": true,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "enabledLog": true,
+        "opacity": 92
+      }
+    },
+    {
+      "id": "utl-notifications",
+      "name": "Powiadomienia",
+      "description": "System spójnych komunikatów o przełączeniach i zapisach.",
+      "category": "utility",
+      "subcategory": "System",
+      "tier": "hud",
+      "enabled": true,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "enabledLog": true,
+        "opacity": 92
+      }
+    },
+    {
+      "id": "utl-friends",
+      "name": "Menedżer znajomych",
+      "description": "Lista zaufanych graczy chroniona przed namierzaniem.",
+      "category": "utility",
+      "subcategory": "Narzędzia",
+      "tier": "hook",
+      "enabled": true,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "enabledLog": true,
+        "opacity": 92
+      }
+    },
+    {
+      "id": "utl-macros",
+      "name": "Menedżer makr",
+      "description": "Krótkie komendy pomocnicze wywoływane z klawiatury.",
+      "category": "utility",
+      "subcategory": "Narzędzia",
+      "tier": "analytics",
+      "enabled": true,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "enabledLog": true,
+        "opacity": 92
+      }
+    },
+    {
+      "id": "utl-keybinds",
+      "name": "Menedżer skrótów",
+      "description": "Wykrywa konflikty klawiszy i zarządza bindowaniem modułów.",
+      "category": "utility",
+      "subcategory": "System",
+      "tier": "hook",
+      "enabled": true,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "enabledLog": true,
+        "opacity": 92
+      }
+    },
+    {
+      "id": "utl-themes",
+      "name": "Menedżer motywów",
+      "description": "Synchronizuje 6 palet kosmicznych w całym interfejsie.",
+      "category": "utility",
+      "subcategory": "Personalizacja",
+      "tier": "hook",
+      "enabled": true,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "enabledLog": true,
+        "opacity": 92
+      }
+    },
+    {
+      "id": "utl-hud-editor",
+      "name": "Edytor HUD",
+      "description": "Tryb przeciągania i skalowania widżetów na ekranie gry.",
+      "category": "utility",
+      "subcategory": "Personalizacja",
+      "tier": "hook",
+      "enabled": true,
+      "keybind": "H",
+      "favorite": false,
+      "settings": {
+        "enabledLog": true,
+        "opacity": 92
+      }
+    },
+    {
+      "id": "utl-perf-monitor",
+      "name": "Monitorowanie wydajności",
+      "description": "Śledzi frametime, zużycie pamięci i stabilność FPS.",
+      "category": "utility",
+      "subcategory": "Diagnostyka",
+      "tier": "analytics",
+      "enabled": true,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "enabledLog": true,
+        "opacity": 92
+      }
+    },
+    {
+      "id": "utl-resource-mon",
+      "name": "Monitoruj zasoby",
+      "description": "Raport obciążenia przez aktywne warstwy wizualne.",
+      "category": "utility",
+      "subcategory": "Diagnostyka",
+      "tier": "analytics",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "enabledLog": true,
+        "opacity": 92
+      }
+    },
+    {
+      "id": "utl-client-info",
+      "name": "Informacje o kliencie",
+      "description": "Wersja Fabric 1.21.4, active profile i podgląd architektury.",
+      "category": "utility",
+      "subcategory": "Diagnostyka",
+      "tier": "analytics",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "enabledLog": true,
+        "opacity": 92
+      }
+    },
+    {
+      "id": "utl-settings-mgr",
+      "name": "Menedżer ustawień",
+      "description": "Centralne opcje skali, przezroczystości i animacji GUI.",
+      "category": "utility",
+      "subcategory": "Personalizacja",
+      "tier": "hook",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "enabledLog": true,
+        "opacity": 92
+      }
+    },
+    {
+      "id": "utl-import-mgr",
+      "name": "Menedżer importu",
+      "description": "Wczytuje i waliduje pliki JSON z profilami i konfiguracją.",
+      "category": "utility",
+      "subcategory": "System",
+      "tier": "hook",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "enabledLog": true,
+        "opacity": 92
+      }
+    },
+    {
+      "id": "utl-export-mgr",
+      "name": "Menedżer eksportu",
+      "description": "Eksportuje ustawienia oraz gotowy projekt moda .zip.",
+      "category": "utility",
+      "subcategory": "System",
+      "tier": "hook",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "enabledLog": true,
+        "opacity": 92
+      }
+    },
+    {
+      "id": "utl-update-mgr",
+      "name": "Menedżer aktualizacji",
+      "description": "Sprawdza zgodność modułów z wersją Minecraft 1.21.4.",
+      "category": "utility",
+      "subcategory": "Diagnostyka",
+      "tier": "analytics",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "enabledLog": true,
+        "opacity": 92
+      }
+    },
+    {
+      "id": "utl-debug-mgr",
+      "name": "Menedżer debugowania",
+      "description": "Rejestr diagnostyczny zdarzeń i konfliktów konfiguracji.",
+      "category": "utility",
+      "subcategory": "Diagnostyka",
+      "tier": "analytics",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "enabledLog": true,
+        "opacity": 92
+      }
+    },
+    {
+      "id": "hud-watermark",
+      "name": "Znak wodny",
+      "description": "Kompaktowe logo ATHER CLIENT z profilem i aktualnym czasem.",
+      "category": "hud",
+      "subcategory": "Nakładka",
+      "tier": "hud",
+      "enabled": true,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "scale": 1,
+        "opacity": 92,
+        "color": "#8b5cf6"
+      }
+    },
+    {
+      "id": "hud-arraylist",
+      "name": "Lista tablicowa",
+      "description": "Uporządkowana lista włączonych modułów w prawym górnym rogu.",
+      "category": "hud",
+      "subcategory": "Nakładka",
+      "tier": "hud",
+      "enabled": true,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "scale": 1,
+        "opacity": 92,
+        "color": "#8b5cf6"
+      }
+    },
+    {
+      "id": "hud-keystrokes",
+      "name": "Naciśnięcie klawiszy",
+      "description": "Podgląd klawiszy W/A/S/D, skoku oraz przycisków myszy.",
+      "category": "hud",
+      "subcategory": "Nakładka",
+      "tier": "hud",
+      "enabled": true,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "scale": 1,
+        "opacity": 92,
+        "color": "#8b5cf6"
+      }
+    },
+    {
+      "id": "hud-cps",
+      "name": "CPS HUD",
+      "description": "Licznik kliknięć na sekundę dla LPM i PPM.",
+      "category": "hud",
+      "subcategory": "Nakładka",
+      "tier": "hud",
+      "enabled": true,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "scale": 1,
+        "opacity": 92,
+        "color": "#8b5cf6"
+      }
+    },
+    {
+      "id": "hud-fps",
+      "name": "HUD FPS",
+      "description": "Wyrazisty licznik klatek na sekundę w stylu kosmicznym.",
+      "category": "hud",
+      "subcategory": "Nakładka",
+      "tier": "hud",
+      "enabled": true,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "scale": 1,
+        "opacity": 92,
+        "color": "#8b5cf6"
+      }
+    },
+    {
+      "id": "hud-ping",
+      "name": "Ping HUD",
+      "description": "Bieżące opóźnienie połączenia w milisekundach.",
+      "category": "hud",
+      "subcategory": "Nakładka",
+      "tier": "hud",
+      "enabled": true,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "scale": 1,
+        "opacity": 92,
+        "color": "#8b5cf6"
+      }
+    },
+    {
+      "id": "hud-coords",
+      "name": "HUD współrzędnych",
+      "description": "Współrzędne X, Y, Z oraz wymiar.",
+      "category": "hud",
+      "subcategory": "Nakładka",
+      "tier": "hud",
+      "enabled": true,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "scale": 1,
+        "opacity": 92,
+        "color": "#8b5cf6"
+      }
+    },
+    {
+      "id": "hud-potions",
+      "name": "Interfejs mikstury",
+      "description": "Lista aktywnych mikstur wraz z czasem trwania.",
+      "category": "hud",
+      "subcategory": "Nakładka",
+      "tier": "hud",
+      "enabled": true,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "scale": 1,
+        "opacity": 92,
+        "color": "#8b5cf6"
+      }
+    },
+    {
+      "id": "hud-armor",
+      "name": "Interfejs pancerza",
+      "description": "Poziomy trwałości czterech części ekwipunku.",
+      "category": "hud",
+      "subcategory": "Nakładka",
+      "tier": "hud",
+      "enabled": true,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "scale": 1,
+        "opacity": 92,
+        "color": "#8b5cf6"
+      }
+    },
+    {
+      "id": "hud-inventory",
+      "name": "HUD ekwipunku",
+      "description": "Kompaktowy podgląd slotów głównego ekwipunku.",
+      "category": "hud",
+      "subcategory": "Nakładka",
+      "tier": "hud",
+      "enabled": true,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "scale": 1,
+        "opacity": 92,
+        "color": "#8b5cf6"
+      }
+    },
+    {
+      "id": "hud-target",
+      "name": "Docelowy HUD",
+      "description": "Pasek zdrowia i status aktualnego przeciwnika.",
+      "category": "hud",
+      "subcategory": "Nakładka",
+      "tier": "hud",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "scale": 1,
+        "opacity": 92,
+        "color": "#8b5cf6"
+      }
+    },
+    {
+      "id": "hud-direction",
+      "name": "HUD kierunku",
+      "description": "Pasek kierunku świata z dokładnym azymutem.",
+      "category": "hud",
+      "subcategory": "Nakładka",
+      "tier": "hud",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "scale": 1,
+        "opacity": 92,
+        "color": "#8b5cf6"
+      }
+    },
+    {
+      "id": "hud-clock",
+      "name": "HUD zegara",
+      "description": "Aktualna godzina lokalna.",
+      "category": "hud",
+      "subcategory": "Nakładka",
+      "tier": "hud",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "scale": 1,
+        "opacity": 92,
+        "color": "#8b5cf6"
+      }
+    },
+    {
+      "id": "hud-session",
+      "name": "HUD sesja",
+      "description": "Czas trwania bieżącej sesji PvP.",
+      "category": "hud",
+      "subcategory": "Nakładka",
+      "tier": "hud",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "scale": 1,
+        "opacity": 92,
+        "color": "#8b5cf6"
+      }
+    },
+    {
+      "id": "hud-speed",
+      "name": "Prędkość HUD",
+      "description": "Chwilowa prędkość gracza w blokach na sekundę.",
+      "category": "hud",
+      "subcategory": "Nakładka",
+      "tier": "hud",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "scale": 1,
+        "opacity": 92,
+        "color": "#8b5cf6"
+      }
+    },
+    {
+      "id": "hud-combo",
+      "name": "Kombinowany HUD",
+      "description": "Licznik bieżącego i najlepszego combo.",
+      "category": "hud",
+      "subcategory": "Nakładka",
+      "tier": "hud",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "scale": 1,
+        "opacity": 92,
+        "color": "#8b5cf6"
+      }
+    },
+    {
+      "id": "hud-radar",
+      "name": "HUD",
+      "description": "Minimalistyczny radar wykrytych celów w pobliżu.",
+      "category": "hud",
+      "subcategory": "Nakładka",
+      "tier": "hud",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "scale": 1,
+        "opacity": 92,
+        "color": "#8b5cf6"
+      }
+    },
+    {
+      "id": "hud-server",
+      "name": "HUD serwera",
+      "description": "Nazwa i wersja aktywnego serwera.",
+      "category": "hud",
+      "subcategory": "Nakładka",
+      "tier": "hud",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "scale": 1,
+        "opacity": 92,
+        "color": "#8b5cf6"
+      }
+    },
+    {
+      "id": "hud-stats",
+      "name": "HUD statystyka",
+      "description": "Skrót K/D oraz liczba trafień z bieżącej sesji.",
+      "category": "hud",
+      "subcategory": "Nakładka",
+      "tier": "hud",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "scale": 1,
+        "opacity": 92,
+        "color": "#8b5cf6"
+      }
+    },
+    {
+      "id": "hud-custom-text",
+      "name": "Niestandardowy tekst HUD",
+      "description": "Własny podpis lub nazwa klanu na ekranie gry.",
+      "category": "hud",
+      "subcategory": "Nakładka",
+      "tier": "hud",
+      "enabled": false,
+      "keybind": null,
+      "favorite": false,
+      "settings": {
+        "scale": 1,
+        "opacity": 92,
+        "color": "#8b5cf6"
+      }
+    }
+  ]
+}

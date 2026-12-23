@@ -1,20 +1,24 @@
 {
   "schemaVersion": 1,
   "id": "atherclient",
-  "version": "1.0.0",
-  "name": "ATHER CLIENT",
-  "description": "Kosmiczny interfejs klienta Minecraft 1.21.4 (HUD, ClickGUI pod Prawym Shiftem, 10 profili, CPS, Keystrokes, pancerz).",
+  "version": "${version}",
+  "name": "ATHER CLIENT — Poza Grą",
+  "description": "Kosmiczny klient Minecraft Fabric 1.21.4 z menu pod Prawy Shift, 226 modułami, edytorem HUD i 10 profilami.",
   "authors": [
-    "ATHER CLIENT"
+    "ATHER Team"
   ],
+  "license": "MIT",
   "environment": "client",
   "entrypoints": {
     "client": [
-      "pl.atherclient.AtherClientMod"
+      "dev.ather.AtherClientMod"
     ]
   },
+  "mixins": [
+    "ather.mixins.json"
+  ],
   "depends": {
-    "fabricloader": ">=0.16.14",
+    "fabricloader": ">=0.16.10",
     "minecraft": "~1.21.4",
     "java": ">=21",
     "fabric-api": "*"

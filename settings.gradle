@@ -9,4 +9,4 @@ pluginManagement {
     }
 }
 
-rootProject.name = 'ather-client'
+rootProject.name = 'ather-client-fabric-1.21.4'
