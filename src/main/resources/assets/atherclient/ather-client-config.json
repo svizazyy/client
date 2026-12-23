@@ -1,0 +1,2150 @@
+{
+  "schema": "ather-client-config-v1",
+  "exportedAt": "2026-12-23T11:59:18.932Z",
+  "activeProfileId": "box-pvp",
+  "themeId": "galaxy-violet",
+  "guiOpacity": 0.92,
+  "guiScale": 1,
+  "reducedMotion": false,
+  "modules": [
+    {
+      "id": "kill-aura",
+      "enabled": true,
+      "keybind": "R",
+      "favorite": true,
+      "settings": {
+        "range": 3.4,
+        "aps": 12,
+        "priority": "Zdrowie",
+        "raytrace": true,
+        "weaponOnly": true
+      }
+    },
+    {
+      "id": "trigger-bot",
+      "enabled": false,
+      "keybind": "V",
+      "favorite": false,
+      "settings": {
+        "delay": 65,
+        "cooldown": 92,
+        "critSync": true
+      }
+    },
+    {
+      "id": "crystal-aura",
+      "enabled": false,
+      "keybind": "X",
+      "favorite": true,
+      "settings": {
+        "placeRange": 4.5,
+        "minDmg": 6.5,
+        "maxSelf": 4,
+        "timing": "Sekwencyjny"
+      }
+    },
+    {
+      "id": "auto-clicker",
+      "enabled": true,
+      "keybind": "G",
+      "favorite": false,
+      "settings": {
+        "minCps": 10,
+        "maxCps": 14,
+        "jitter": true,
+        "leftOnly": true
+      }
+    },
+    {
+      "id": "criticals",
+      "enabled": true,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "mode": "Skok",
+        "onlyOnMove": false,
+        "visualBurst": true
+      }
+    },
+    {
+      "id": "reach",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "distance": 3.3,
+        "showRing": true
+      }
+    },
+    {
+      "id": "hitbox",
+      "enabled": true,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "expand": 0.12,
+        "outline": true,
+        "boxColor": "#06b6d4"
+      }
+    },
+    {
+      "id": "auto-trap",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "bpt": 4,
+        "topCap": true,
+        "rotate": true
+      }
+    },
+    {
+      "id": "auto-web",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "range": 4,
+        "predict": true
+      }
+    },
+    {
+      "id": "hole-filler",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "radius": 3.5,
+        "onlyCombat": true
+      }
+    },
+    {
+      "id": "combat-speed",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "multiplier": 1.15,
+        "profile": "Strafe"
+      }
+    },
+    {
+      "id": "auto-totem",
+      "enabled": true,
+      "keybind": "T",
+      "favorite": true,
+      "settings": {
+        "healthThreshold": 12,
+        "crystalCheck": true,
+        "notify": true
+      }
+    },
+    {
+      "id": "surround",
+      "enabled": false,
+      "keybind": "Z",
+      "favorite": false,
+      "settings": {
+        "center": true,
+        "disableOnJump": true,
+        "blocksPerTick": 4
+      }
+    },
+    {
+      "id": "auto-block",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "chance": 85,
+        "style": "Interwał"
+      }
+    },
+    {
+      "id": "anti-knockback",
+      "enabled": true,
+      "keybind": "K",
+      "favorite": false,
+      "settings": {
+        "horizontal": 40,
+        "vertical": 55,
+        "explosions": true
+      }
+    },
+    {
+      "id": "scaffold",
+      "enabled": false,
+      "keybind": "B",
+      "favorite": false,
+      "settings": {
+        "tower": "Dynamiczny",
+        "safeWalk": true,
+        "silentSwitch": true
+      }
+    },
+    {
+      "id": "target-selector",
+      "enabled": true,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "players": true,
+        "mobs": false,
+        "ignoreFriends": true
+      }
+    },
+    {
+      "id": "target-priority",
+      "enabled": true,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "sortBy": "Najniższe HP",
+        "lockTarget": true
+      }
+    },
+    {
+      "id": "target-switch",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "switchDelay": 180,
+        "stickyOnCombo": true
+      }
+    },
+    {
+      "id": "target-hud",
+      "enabled": true,
+      "keybind": "Brak",
+      "favorite": true,
+      "settings": {
+        "style": "Kosmiczny",
+        "opacity": 90,
+        "showArmor": true,
+        "accent": "#8b5cf6"
+      }
+    },
+    {
+      "id": "target-esp",
+      "enabled": true,
+      "keybind": "Brak",
+      "favorite": true,
+      "settings": {
+        "shape": "Pierścień",
+        "speed": 1.4,
+        "espColor": "#06b6d4"
+      }
+    },
+    {
+      "id": "target-info",
+      "enabled": true,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "showDistance": true,
+        "showWinProb": true
+      }
+    },
+    {
+      "id": "cps-counter",
+      "enabled": true,
+      "keybind": "Brak",
+      "favorite": true,
+      "settings": {
+        "showRight": true,
+        "showPeak": true,
+        "color": "#06b6d4"
+      }
+    },
+    {
+      "id": "combo-counter",
+      "enabled": true,
+      "keybind": "Brak",
+      "favorite": true,
+      "settings": {
+        "resetTime": 3.5,
+        "pulse": true
+      }
+    },
+    {
+      "id": "hit-indicators",
+      "enabled": true,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "duration": 220,
+        "hitColor": "#f43f5e"
+      }
+    },
+    {
+      "id": "damage-indicators",
+      "enabled": true,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "critsBold": true,
+        "fadeSpeed": 1.2,
+        "critColor": "#f59e0b"
+      }
+    },
+    {
+      "id": "attack-stats",
+      "enabled": true,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "resetPerFight": false
+      }
+    },
+    {
+      "id": "combat-notifications",
+      "enabled": true,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "totemPop": true,
+        "comboAlert": true,
+        "lowArmor": true
+      }
+    },
+    {
+      "id": "combat-replay",
+      "enabled": true,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "bufferSeconds": 60,
+        "autoMarkCrit": true
+      }
+    },
+    {
+      "id": "combat-analytics",
+      "enabled": true,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "window": 20
+      }
+    },
+    {
+      "id": "armor-info",
+      "enabled": true,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "format": "Procenty"
+      }
+    },
+    {
+      "id": "weapon-info",
+      "enabled": true,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "showEnchants": true
+      }
+    },
+    {
+      "id": "attack-cooldown",
+      "enabled": true,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "position": "Pod celownikiem",
+        "fillColor": "#8b5cf6"
+      }
+    },
+    {
+      "id": "combat-crosshair",
+      "enabled": true,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "gap": 5,
+        "length": 8,
+        "dot": true,
+        "crossColor": "#22d3ee"
+      }
+    },
+    {
+      "id": "combat-profiles",
+      "enabled": true,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "active": "BoxPvP"
+      }
+    },
+    {
+      "id": "combat-settings",
+      "enabled": true,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "combatFirst": true,
+        "autoHideVisuals": false
+      }
+    },
+    {
+      "id": "combat-visualizer",
+      "enabled": true,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "rangeCircle": true,
+        "shockwave": true
+      }
+    },
+    {
+      "id": "combat-timeline",
+      "enabled": true,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "maxItems": 25
+      }
+    },
+    {
+      "id": "combat-tracker",
+      "enabled": true,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "timeout": 8
+      }
+    },
+    {
+      "id": "sprint",
+      "enabled": true,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "omni": false
+      }
+    },
+    {
+      "id": "toggle-sprint",
+      "enabled": true,
+      "keybind": "Left Control",
+      "favorite": false,
+      "settings": {
+        "showHud": true
+      }
+    },
+    {
+      "id": "sneak",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "edgeProtect": true
+      }
+    },
+    {
+      "id": "toggle-sneak",
+      "enabled": false,
+      "keybind": "Left Shift",
+      "favorite": false,
+      "settings": {
+        "autoDisableInv": true
+      }
+    },
+    {
+      "id": "movement-hud",
+      "enabled": true,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "opacity": 85
+      }
+    },
+    {
+      "id": "speed-display",
+      "enabled": true,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "unit": "b/s"
+      }
+    },
+    {
+      "id": "jump-display",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {}
+    },
+    {
+      "id": "fall-distance",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "warnAt": 4
+      }
+    },
+    {
+      "id": "coords-hud-move",
+      "enabled": true,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "nether": true
+      }
+    },
+    {
+      "id": "direction-hud-move",
+      "enabled": true,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "degrees": true
+      }
+    },
+    {
+      "id": "movement-stats",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {}
+    },
+    {
+      "id": "velocity-display",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {}
+    },
+    {
+      "id": "movement-graph",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "lineColor": "#06b6d4"
+      }
+    },
+    {
+      "id": "speed-graph",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "window": 15
+      }
+    },
+    {
+      "id": "jump-stats",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {}
+    },
+    {
+      "id": "landing-effects",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "color": "#8b5cf6"
+      }
+    },
+    {
+      "id": "step-counter",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {}
+    },
+    {
+      "id": "movement-replay",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "length": 30
+      }
+    },
+    {
+      "id": "parkour-trainer",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "audioCue": false
+      }
+    },
+    {
+      "id": "jump-trainer",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {}
+    },
+    {
+      "id": "sprint-trainer",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "wTapGuide": true
+      }
+    },
+    {
+      "id": "movement-practice",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {}
+    },
+    {
+      "id": "trajectory-preview",
+      "enabled": true,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "color": "#22d3ee"
+      }
+    },
+    {
+      "id": "elytra-hud",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "pitchGuide": true
+      }
+    },
+    {
+      "id": "boat-hud",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {}
+    },
+    {
+      "id": "horse-hud",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {}
+    },
+    {
+      "id": "swim-hud",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {}
+    },
+    {
+      "id": "climb-hud",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {}
+    },
+    {
+      "id": "movement-notifications",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {}
+    },
+    {
+      "id": "movement-profiles",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "preset": "PvP"
+      }
+    },
+    {
+      "id": "sky-customizer",
+      "enabled": true,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "brightness": 95,
+        "opacity": 92,
+        "tint": "#8b5cf6"
+      }
+    },
+    {
+      "id": "custom-sky",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "blend": "Gładkie",
+        "opacity": 90
+      }
+    },
+    {
+      "id": "galaxy-sky",
+      "enabled": true,
+      "keybind": "Brak",
+      "favorite": true,
+      "settings": {
+        "intensity": 85,
+        "rotation": 0.6
+      }
+    },
+    {
+      "id": "nebula-sky",
+      "enabled": true,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "density": 75,
+        "nebulaColor": "#a855f7"
+      }
+    },
+    {
+      "id": "sunset-sky",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "warmth": 70
+      }
+    },
+    {
+      "id": "sunrise-sky",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "glow": 65
+      }
+    },
+    {
+      "id": "night-sky",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "darkness": 88
+      }
+    },
+    {
+      "id": "aurora-sky",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "speed": 1.1,
+        "opacity": 82,
+        "colorA": "#06b6d4"
+      }
+    },
+    {
+      "id": "cosmic-sky",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "depth": 80
+      }
+    },
+    {
+      "id": "animated-sky",
+      "enabled": true,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "speed": 1
+      }
+    },
+    {
+      "id": "rainbow-sky",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "cycle": 0.8
+      }
+    },
+    {
+      "id": "custom-sun",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "size": 1.1,
+        "sunColor": "#fbbf24"
+      }
+    },
+    {
+      "id": "custom-moon",
+      "enabled": true,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "size": 1.25,
+        "moonColor": "#cbd5e1"
+      }
+    },
+    {
+      "id": "starfield",
+      "enabled": true,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "count": 140,
+        "twinkle": 65
+      }
+    },
+    {
+      "id": "shooting-stars",
+      "enabled": true,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "frequency": 4,
+        "trailColor": "#22d3ee"
+      }
+    },
+    {
+      "id": "constellations",
+      "enabled": true,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "opacity": 38
+      }
+    },
+    {
+      "id": "custom-clouds",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "height": 70,
+        "opacity": 45
+      }
+    },
+    {
+      "id": "cloud-animations",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "drift": 1
+      }
+    },
+    {
+      "id": "custom-weather",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "weather": "Pogodnie"
+      }
+    },
+    {
+      "id": "weather-particles",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "amount": 40
+      }
+    },
+    {
+      "id": "bloom",
+      "enabled": true,
+      "keybind": "Brak",
+      "favorite": true,
+      "settings": {
+        "strength": 65,
+        "radius": 18
+      }
+    },
+    {
+      "id": "motion-blur",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "amount": 28
+      }
+    },
+    {
+      "id": "dynamic-lighting",
+      "enabled": true,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "radius": 75
+      }
+    },
+    {
+      "id": "custom-fog",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "density": 35
+      }
+    },
+    {
+      "id": "colored-fog",
+      "enabled": true,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "fogColor": "#312e81",
+        "opacity": 48
+      }
+    },
+    {
+      "id": "ambient-particles",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "count": 45
+      }
+    },
+    {
+      "id": "cosmic-particles",
+      "enabled": true,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "count": 65,
+        "particleColor": "#06b6d4"
+      }
+    },
+    {
+      "id": "rainbow-particles",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "speed": 1.2
+      }
+    },
+    {
+      "id": "trails",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "length": 60,
+        "trailColor": "#8b5cf6"
+      }
+    },
+    {
+      "id": "particle-customizer",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "scale": 1.1
+      }
+    },
+    {
+      "id": "damage-particles",
+      "enabled": true,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "burst": 14,
+        "color": "#f43f5e"
+      }
+    },
+    {
+      "id": "crit-particles",
+      "enabled": true,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "burst": 16,
+        "color": "#fbbf24"
+      }
+    },
+    {
+      "id": "enchant-effects",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "glintColor": "#a855f7",
+        "speed": 1.2
+      }
+    },
+    {
+      "id": "custom-fire",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "height": 55,
+        "fireColor": "#38bdf8"
+      }
+    },
+    {
+      "id": "custom-water",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "clarity": 80
+      }
+    },
+    {
+      "id": "water-reflections",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "strength": 55
+      }
+    },
+    {
+      "id": "custom-lava",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "lavaColor": "#f97316"
+      }
+    },
+    {
+      "id": "custom-shadows",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "softness": 65
+      }
+    },
+    {
+      "id": "outline-effects",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "width": 1.5,
+        "outlineColor": "#8b5cf6"
+      }
+    },
+    {
+      "id": "shader-control",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "saturation": 112,
+        "contrast": 105
+      }
+    },
+    {
+      "id": "player-esp",
+      "enabled": true,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "color": "#06b6d4",
+        "opacity": 85
+      }
+    },
+    {
+      "id": "item-esp",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "color": "#fbbf24"
+      }
+    },
+    {
+      "id": "mob-esp",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "color": "#f43f5e"
+      }
+    },
+    {
+      "id": "chest-esp",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "color": "#f59e0b"
+      }
+    },
+    {
+      "id": "entity-esp",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "color": "#a855f7"
+      }
+    },
+    {
+      "id": "nametags",
+      "enabled": true,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "scale": 1,
+        "background": true
+      }
+    },
+    {
+      "id": "health-bars",
+      "enabled": true,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "gradient": true
+      }
+    },
+    {
+      "id": "armor-display",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "compact": true
+      }
+    },
+    {
+      "id": "distance-tags",
+      "enabled": true,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "maxDist": 64
+      }
+    },
+    {
+      "id": "highlights",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "color": "#c084fc"
+      }
+    },
+    {
+      "id": "entity-glow",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "intensity": 58
+      }
+    },
+    {
+      "id": "tracers",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "opacity": 40,
+        "color": "#38bdf8"
+      }
+    },
+    {
+      "id": "skeleton-esp",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "thickness": 1.5,
+        "color": "#e2e8f0"
+      }
+    },
+    {
+      "id": "box-esp",
+      "enabled": true,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "style": "Narożniki",
+        "color": "#8b5cf6"
+      }
+    },
+    {
+      "id": "esp-2d",
+      "enabled": true,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "outline": true
+      }
+    },
+    {
+      "id": "esp-3d",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "fill": 14
+      }
+    },
+    {
+      "id": "item-labels",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "rareOnly": false
+      }
+    },
+    {
+      "id": "dropped-highlight",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "color": "#facc15"
+      }
+    },
+    {
+      "id": "storage-highlights",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "shulkers": true
+      }
+    },
+    {
+      "id": "direction-arrows",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "radius": 54,
+        "color": "#06b6d4"
+      }
+    },
+    {
+      "id": "fullbright",
+      "enabled": true,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "gamma": 100
+      }
+    },
+    {
+      "id": "custom-crosshair",
+      "enabled": true,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "shape": "Krzyżyk",
+        "size": 9,
+        "color": "#22d3ee"
+      }
+    },
+    {
+      "id": "crosshair-anim",
+      "enabled": true,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "spread": 6
+      }
+    },
+    {
+      "id": "damage-tint",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "tint": "#f43f5e",
+        "opacity": 35
+      }
+    },
+    {
+      "id": "low-fire",
+      "enabled": true,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "offset": 65
+      }
+    },
+    {
+      "id": "custom-hurt-cam",
+      "enabled": true,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "tilt": 25
+      }
+    },
+    {
+      "id": "camera-smooth",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "smooth": 40
+      }
+    },
+    {
+      "id": "zoom",
+      "enabled": false,
+      "keybind": "C",
+      "favorite": false,
+      "settings": {
+        "factor": 3,
+        "smoothZoom": true
+      }
+    },
+    {
+      "id": "fov-changer",
+      "enabled": true,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "fov": 95
+      }
+    },
+    {
+      "id": "visual-settings",
+      "enabled": true,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "preset": "Wysoka"
+      }
+    },
+    {
+      "id": "minimal-hand",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "scale": 0.85
+      }
+    },
+    {
+      "id": "swing-anim",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "style": "Ather",
+        "speed": 1.1
+      }
+    },
+    {
+      "id": "player-hud",
+      "enabled": true,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "opacity": 88
+      }
+    },
+    {
+      "id": "health-hud",
+      "enabled": true,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "showAbsorption": true
+      }
+    },
+    {
+      "id": "armor-ui",
+      "enabled": true,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "layout": "Pionowy"
+      }
+    },
+    {
+      "id": "hunger-hud",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {}
+    },
+    {
+      "id": "saturation-hud",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {}
+    },
+    {
+      "id": "potion-ui",
+      "enabled": true,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "compact": true
+      }
+    },
+    {
+      "id": "effects-display",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {}
+    },
+    {
+      "id": "inventory-hud",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "scale": 0.9
+      }
+    },
+    {
+      "id": "armor-durability",
+      "enabled": true,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "lowWarn": true
+      }
+    },
+    {
+      "id": "item-durability",
+      "enabled": true,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "numbers": true
+      }
+    },
+    {
+      "id": "equipment-display",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {}
+    },
+    {
+      "id": "totem-counter",
+      "enabled": true,
+      "keybind": "Brak",
+      "favorite": true,
+      "settings": {
+        "warnZero": true
+      }
+    },
+    {
+      "id": "pearl-counter",
+      "enabled": true,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {}
+    },
+    {
+      "id": "gapple-counter",
+      "enabled": true,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {}
+    },
+    {
+      "id": "arrow-counter",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {}
+    },
+    {
+      "id": "clock-hud",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "format": "24h"
+      }
+    },
+    {
+      "id": "stopwatch",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {}
+    },
+    {
+      "id": "session-counter",
+      "enabled": true,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {}
+    },
+    {
+      "id": "playtime-counter",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {}
+    },
+    {
+      "id": "player-stats",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {}
+    },
+    {
+      "id": "fps-display",
+      "enabled": true,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "showMin": false
+      }
+    },
+    {
+      "id": "ping-display",
+      "enabled": true,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {}
+    },
+    {
+      "id": "server-info",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {}
+    },
+    {
+      "id": "biome-info",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {}
+    },
+    {
+      "id": "status-notifications",
+      "enabled": true,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {}
+    },
+    {
+      "id": "coordinates",
+      "enabled": true,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "showNether": true
+      }
+    },
+    {
+      "id": "biome-finder",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {}
+    },
+    {
+      "id": "world-info",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {}
+    },
+    {
+      "id": "time-display",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "style": "Zegar"
+      }
+    },
+    {
+      "id": "weather-display",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {}
+    },
+    {
+      "id": "direction-compass",
+      "enabled": true,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "width": 220
+      }
+    },
+    {
+      "id": "landmarks",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "beamColor": "#06b6d4"
+      }
+    },
+    {
+      "id": "waypoint-manager",
+      "enabled": true,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "showDistance": true
+      }
+    },
+    {
+      "id": "distance-calculator",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {}
+    },
+    {
+      "id": "block-info",
+      "enabled": true,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "showTool": true
+      }
+    },
+    {
+      "id": "block-counter",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {}
+    },
+    {
+      "id": "chunk-borders",
+      "enabled": false,
+      "keybind": "F9",
+      "favorite": false,
+      "settings": {
+        "borderColor": "#a855f7",
+        "opacity": 60
+      }
+    },
+    {
+      "id": "chunk-info",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {}
+    },
+    {
+      "id": "structure-info",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {}
+    },
+    {
+      "id": "light-level",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "threshold": 7
+      }
+    },
+    {
+      "id": "generation-info",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {}
+    },
+    {
+      "id": "world-map",
+      "enabled": false,
+      "keybind": "M",
+      "favorite": false,
+      "settings": {
+        "grid": true
+      }
+    },
+    {
+      "id": "minimap",
+      "enabled": true,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "size": 110,
+        "rotate": true
+      }
+    },
+    {
+      "id": "entity-counter",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {}
+    },
+    {
+      "id": "world-stats",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {}
+    },
+    {
+      "id": "module-search",
+      "enabled": true,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "fuzzy": true
+      }
+    },
+    {
+      "id": "module-manager",
+      "enabled": true,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {}
+    },
+    {
+      "id": "config-manager",
+      "enabled": true,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "autosave": true
+      }
+    },
+    {
+      "id": "profile-manager",
+      "enabled": true,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {}
+    },
+    {
+      "id": "screenshot-manager",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "format": "PNG"
+      }
+    },
+    {
+      "id": "replay-manager",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "maxClips": 20
+      }
+    },
+    {
+      "id": "notifications",
+      "enabled": true,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "duration": 3.2
+      }
+    },
+    {
+      "id": "friends-manager",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {}
+    },
+    {
+      "id": "command-manager",
+      "enabled": true,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {}
+    },
+    {
+      "id": "keybind-manager",
+      "enabled": true,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "warnConflict": true
+      }
+    },
+    {
+      "id": "theme-manager",
+      "enabled": true,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "theme": "Galaxy Violet"
+      }
+    },
+    {
+      "id": "hud-editor",
+      "enabled": true,
+      "keybind": "Right Shift",
+      "favorite": false,
+      "settings": {}
+    },
+    {
+      "id": "performance-monitor",
+      "enabled": true,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "lowFx": false
+      }
+    },
+    {
+      "id": "resource-monitor",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {}
+    },
+    {
+      "id": "client-info",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {}
+    },
+    {
+      "id": "settings-manager",
+      "enabled": true,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "opacity": 92,
+        "scale": 100
+      }
+    },
+    {
+      "id": "import-manager",
+      "enabled": true,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {}
+    },
+    {
+      "id": "export-manager",
+      "enabled": true,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {}
+    },
+    {
+      "id": "update-manager",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {}
+    },
+    {
+      "id": "debug-manager",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "captureEvents": true
+      }
+    },
+    {
+      "id": "hud-watermark",
+      "enabled": true,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "style": "Gradient",
+        "opacity": 92
+      }
+    },
+    {
+      "id": "hud-arraylist",
+      "enabled": true,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "combatTop": true,
+        "accent": "#8b5cf6"
+      }
+    },
+    {
+      "id": "hud-keystrokes",
+      "enabled": true,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "showCps": true
+      }
+    },
+    {
+      "id": "hud-cps",
+      "enabled": true,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "color": "#06b6d4"
+      }
+    },
+    {
+      "id": "hud-fps",
+      "enabled": true,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {}
+    },
+    {
+      "id": "hud-ping",
+      "enabled": true,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {}
+    },
+    {
+      "id": "hud-coords",
+      "enabled": true,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {}
+    },
+    {
+      "id": "hud-potions",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {}
+    },
+    {
+      "id": "hud-armor",
+      "enabled": true,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {}
+    },
+    {
+      "id": "hud-inventory",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {}
+    },
+    {
+      "id": "hud-target",
+      "enabled": true,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {}
+    },
+    {
+      "id": "hud-direction",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {}
+    },
+    {
+      "id": "hud-clock",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {}
+    },
+    {
+      "id": "hud-session",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {}
+    },
+    {
+      "id": "hud-speed",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {}
+    },
+    {
+      "id": "hud-combined",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {}
+    },
+    {
+      "id": "hud-notifications",
+      "enabled": true,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {}
+    },
+    {
+      "id": "hud-server",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {}
+    },
+    {
+      "id": "hud-stats",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {}
+    },
+    {
+      "id": "hud-custom-text",
+      "enabled": false,
+      "keybind": "Brak",
+      "favorite": false,
+      "settings": {
+        "align": "Lewo"
+      }
+    }
+  ],
+  "hudWidgets": [
+    {
+      "id": "w-watermark",
+      "label": "Znak Wodny",
+      "moduleId": "hud-watermark",
+      "x": 3,
+      "y": 4,
+      "scale": 1,
+      "opacity": 0.94,
+      "color": "#8b5cf6",
+      "visible": true
+    },
+    {
+      "id": "w-arraylist",
+      "label": "Lista Tablicowa",
+      "moduleId": "hud-arraylist",
+      "x": 77,
+      "y": 4,
+      "scale": 0.92,
+      "opacity": 0.9,
+      "color": "#06b6d4",
+      "visible": true
+    },
+    {
+      "id": "w-target",
+      "label": "Docelowy HUD",
+      "moduleId": "hud-target",
+      "x": 58,
+      "y": 63,
+      "scale": 1,
+      "opacity": 0.94,
+      "color": "#8b5cf6",
+      "visible": true
+    },
+    {
+      "id": "w-keystrokes",
+      "label": "Naciśnięcia Klawiszy",
+      "moduleId": "hud-keystrokes",
+      "x": 3,
+      "y": 64,
+      "scale": 0.92,
+      "opacity": 0.9,
+      "color": "#3b82f6",
+      "visible": true
+    },
+    {
+      "id": "w-cps",
+      "label": "CPS HUD",
+      "moduleId": "hud-cps",
+      "x": 3,
+      "y": 20,
+      "scale": 0.95,
+      "opacity": 0.92,
+      "color": "#06b6d4",
+      "visible": true
+    },
+    {
+      "id": "w-fps",
+      "label": "HUD FPS",
+      "moduleId": "hud-fps",
+      "x": 3,
+      "y": 31,
+      "scale": 0.95,
+      "opacity": 0.9,
+      "color": "#e2e8f0",
+      "visible": true
+    },
+    {
+      "id": "w-ping",
+      "label": "Ping HUD",
+      "moduleId": "hud-ping",
+      "x": 14,
+      "y": 31,
+      "scale": 0.95,
+      "opacity": 0.9,
+      "color": "#22d3ee",
+      "visible": true
+    },
+    {
+      "id": "w-coords",
+      "label": "HUD Współrzędnych",
+      "moduleId": "hud-coords",
+      "x": 3,
+      "y": 88,
+      "scale": 0.92,
+      "opacity": 0.88,
+      "color": "#a855f7",
+      "visible": true
+    },
+    {
+      "id": "w-armor",
+      "label": "Pancerz",
+      "moduleId": "hud-armor",
+      "x": 76,
+      "y": 84,
+      "scale": 0.95,
+      "opacity": 0.9,
+      "color": "#06b6d4",
+      "visible": true
+    },
+    {
+      "id": "w-potions",
+      "label": "Mikstury",
+      "moduleId": "hud-potions",
+      "x": 3,
+      "y": 43,
+      "scale": 0.9,
+      "opacity": 0.88,
+      "color": "#c084fc",
+      "visible": false
+    },
+    {
+      "id": "w-direction",
+      "label": "Kierunek",
+      "moduleId": "hud-direction",
+      "x": 40,
+      "y": 4,
+      "scale": 0.95,
+      "opacity": 0.9,
+      "color": "#38bdf8",
+      "visible": false
+    },
+    {
+      "id": "w-stats",
+      "label": "Statystyki Walki",
+      "moduleId": "hud-stats",
+      "x": 76,
+      "y": 42,
+      "scale": 0.92,
+      "opacity": 0.9,
+      "color": "#8b5cf6",
+      "visible": false
+    }
+  ],
+  "customProfiles": []
+}

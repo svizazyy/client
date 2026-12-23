@@ -1,0 +1,26 @@
+ATHER CLIENT — Jak zrobić z tego gotowy plik .jar do Minecraft 1.21.4 (Fabric)?
+==============================================================================
+
+To jest kompletny projekt moda Fabric 1.21.4 (Java 21). W środku masz:
+- Prawdziwy HUD w grze (Znak wodny, FPS, Ping, CPS, Współrzędne, Pancerz, Keystrokes, Lista modułów)
+- Kosmiczne menu ClickGUI otwierane klawiszem PRAWY SHIFT
+- Toggle Sprint pod klawiszem V
+- Przełącznik 10 profili oraz zapisywanie ustawień do .minecraft/config/atherclient.json
+
+SPOSÓB 1 — NAJSZYBSZY (bez instalowania Javy na komputerze, przez GitHub):
+1. Rozpakuj ten plik ZIP.
+2. Załóż/otwórz darmowe repozytorium na GitHub.com i wrzuć do niego wszystkie rozpakowane pliki.
+3. Wejdź w zakładkę "Actions" w swoim repozytorium.
+4. GitHub sam skompiluje moda (plik .github/workflows/build-mod.yml jest już gotowy!).
+5. Po ~1 minucie kliknij zielone zadanie i pobierz "ather-client-1.21.4-jar".
+6. W środku znajdziesz plik ather-client-1.0.0.jar — wrzuć go do folderu:
+   %appdata%\.minecraft\mods\
+7. Uruchom Minecraft 1.21.4 z Fabric Loaderem (0.16.14+) i Fabric API (0.119.2+1.21.4).
+8. W grze wciśnij PRAWY SHIFT!
+
+SPOSÓB 2 — NA KOMPUTERZE (IntelliJ IDEA + Java 21):
+1. Rozpakuj ZIP i otwórz folder w darmowym IntelliJ IDEA Community Edition.
+2. Poczekaj aż Gradle pobierze zależności Fabric 1.21.4.
+3. W panelu Gradle po prawej kliknij: Tasks -> build -> build.
+4. Gotowy plik .jar pojawi się w folderze build/libs/.
+5. Wrzuć plik ather-client-1.0.0.jar (NIE ten z dopiskiem "-sources") do %appdata%\.minecraft\mods\.
